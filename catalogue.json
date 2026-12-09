@@ -1022,6 +1022,137 @@
         "en": "Deals with burglary, hunger, poverty, precariousness and social exclusion, through the lens of human distress.",
         "es": "Evoca el robo con allanamiento, el hambre, la pobreza, la precariedad y la exclusión social, desde la perspectiva de la angustia humana."
       }
+    },
+    {
+      "id": "034",
+      "titre": {
+        "fr": "Le monde que nous leur laisserons",
+        "en": "The World We’ll Leave Behind",
+        "es": "El mundo que les dejaremos"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "034 Le monde que nous leur laisserons",
+      "style": "Folk acoustique · Reggae roots",
+      "bpm": 68,
+      "duree": "~4:54",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "transmission",
+        "guerre",
+        "haine",
+        "racisme",
+        "tolérance",
+        "espoir"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la guerre, la haine, le racisme et les blessures du passé.",
+        "en": "Deals with war, hatred, racism and the wounds of the past.",
+        "es": "Evoca la guerra, el odio, el racismo y las heridas del pasado."
+      }
+    },
+    {
+      "id": "035",
+      "titre": {
+        "fr": "Quand la mémoire s'en mêle",
+        "en": "When Memory Meddles",
+        "es": "Cuando la memoria se enreda"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "035 Quand la memoire s en mele",
+      "style": "Pop alternative électro · Rock sombre minimaliste",
+      "bpm": 108,
+      "duree": "~4:34",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "maladie d'Alzheimer",
+        "mémoire",
+        "vieillesse",
+        "amour",
+        "couple"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la maladie d'Alzheimer, la perte de mémoire, la vieillesse et la confusion qu'elles entraînent dans un couple.",
+        "en": "Deals with Alzheimer's disease, memory loss, old age and the confusion they bring into a couple's life.",
+        "es": "Evoca la enfermedad de Alzheimer, la pérdida de memoria, la vejez y la confusión que provocan en una pareja."
+      }
+    },
+    {
+      "id": "036",
+      "titre": {
+        "fr": "Le yin et le yang, l’ombre et la lumière",
+        "en": "Yin and Yang, the Shadow and the Light",
+        "es": "El yin y el yang, la sombra y la luz"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "036 Le yin et le yang",
+      "style": "Rock alternatif cinématique · Blues rock",
+      "bpm": 76,
+      "duree": "~5:30",
+      "album": "A COMPLETER",
+      "config": "minotaure_solo",
+      "themes": [
+        "amour",
+        "couple",
+        "fibromyalgie",
+        "douleurs chroniques",
+        "traumatisme",
+        "résilience"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la fibromyalgie, les douleurs chroniques, la souffrance psychologique et les traumatismes du passé.",
+        "en": "Deals with fibromyalgia, chronic pain, psychological suffering and past trauma.",
+        "es": "Evoca la fibromialgia, el dolor crónico, el sufrimiento psicológico y los traumas del pasado."
+      }
+    },
+    {
+      "id": "037",
+      "titre": {
+        "fr": "Qui était la Bête ?",
+        "en": "But Who Is the Beast?",
+        "es": "¿Pero quién es la Bestia?"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "037 Qui etait la Bete",
+      "style": "Folk-rock celtique · Récit",
+      "bpm": 136,
+      "duree": "~6:05",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "histoire",
+        "Bête du Gévaudan",
+        "peur",
+        "faim",
+        "injustice sociale",
+        "mort d'enfants"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque des disparitions et des morts d'enfants, la peur, la faim, la misère et l'injustice sociale.",
+        "en": "Deals with the disappearance and death of children, fear, hunger, poverty and social injustice.",
+        "es": "Evoca desapariciones y muertes de niños, el miedo, el hambre, la miseria y la injusticia social."
+      }
     }
   ]
 }
