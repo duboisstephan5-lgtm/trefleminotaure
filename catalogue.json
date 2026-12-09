@@ -1026,71 +1026,6 @@
     {
       "id": "034",
       "titre": {
-        "fr": "Le monde que nous leur laisserons",
-        "en": "The World We’ll Leave Behind",
-        "es": "El mundo que les dejaremos"
-      },
-      "soustitre": {
-        "fr": "",
-        "en": "",
-        "es": ""
-      },
-      "dossier": "034 Le monde que nous leur laisserons",
-      "style": "Folk acoustique · Reggae roots",
-      "bpm": 68,
-      "duree": "~4:54",
-      "album": "A COMPLETER",
-      "config": "duo",
-      "themes": [
-        "transmission",
-        "guerre",
-        "haine",
-        "racisme",
-        "tolérance",
-        "espoir"
-      ],
-      "sensible": true,
-      "avertissement": {
-        "fr": "Évoque la guerre, la haine, le racisme et les blessures du passé.",
-        "en": "Deals with war, hatred, racism and the wounds of the past.",
-        "es": "Evoca la guerra, el odio, el racismo y las heridas del pasado."
-      }
-    },
-    {
-      "id": "035",
-      "titre": {
-        "fr": "Quand la mémoire s'en mêle",
-        "en": "When Memory Meddles",
-        "es": "Cuando la memoria se enreda"
-      },
-      "soustitre": {
-        "fr": "",
-        "en": "",
-        "es": ""
-      },
-      "dossier": "035 Quand la memoire s en mele",
-      "style": "Pop alternative électro · Rock sombre minimaliste",
-      "bpm": 108,
-      "duree": "~4:34",
-      "album": "A COMPLETER",
-      "config": "duo",
-      "themes": [
-        "maladie d'Alzheimer",
-        "mémoire",
-        "vieillesse",
-        "amour",
-        "couple"
-      ],
-      "sensible": true,
-      "avertissement": {
-        "fr": "Évoque la maladie d'Alzheimer, la perte de mémoire, la vieillesse et la confusion qu'elles entraînent dans un couple.",
-        "en": "Deals with Alzheimer's disease, memory loss, old age and the confusion they bring into a couple's life.",
-        "es": "Evoca la enfermedad de Alzheimer, la pérdida de memoria, la vejez y la confusión que provocan en una pareja."
-      }
-    },
-    {
-      "id": "036",
-      "titre": {
         "fr": "Le yin et le yang, l’ombre et la lumière",
         "en": "Yin and Yang, the Shadow and the Light",
         "es": "El yin y el yang, la sombra y la luz"
@@ -1100,7 +1035,7 @@
         "en": "",
         "es": ""
       },
-      "dossier": "036 Le yin et le yang",
+      "dossier": "034 Le yin et le yang",
       "style": "Rock alternatif cinématique · Blues rock",
       "bpm": 76,
       "duree": "~5:30",
@@ -1122,6 +1057,71 @@
       }
     },
     {
+      "id": "035",
+      "titre": {
+        "fr": "Le monde que nous leur laisserons",
+        "en": "The World We’ll Leave Behind",
+        "es": "El mundo que les dejaremos"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "035 Le monde que nous leur laisserons",
+      "style": "Folk acoustique · Reggae roots",
+      "bpm": 68,
+      "duree": "~4:54",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "transmission",
+        "guerre",
+        "haine",
+        "racisme",
+        "tolérance",
+        "espoir"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la guerre, la haine, le racisme et les blessures du passé.",
+        "en": "Deals with war, hatred, racism and the wounds of the past.",
+        "es": "Evoca la guerra, el odio, el racismo y las heridas del pasado."
+      }
+    },
+    {
+      "id": "036",
+      "titre": {
+        "fr": "Quand la mémoire s'en mêle",
+        "en": "When Memory Meddles",
+        "es": "Cuando la memoria se enreda"
+      },
+      "soustitre": {
+        "fr": "",
+        "en": "",
+        "es": ""
+      },
+      "dossier": "036 Quand la memoire s'en mêle",
+      "style": "Pop alternative électro · Rock sombre minimaliste",
+      "bpm": 108,
+      "duree": "~4:34",
+      "album": "A COMPLETER",
+      "config": "duo",
+      "themes": [
+        "maladie d'Alzheimer",
+        "mémoire",
+        "vieillesse",
+        "amour",
+        "couple"
+      ],
+      "sensible": true,
+      "avertissement": {
+        "fr": "Évoque la maladie d'Alzheimer, la perte de mémoire, la vieillesse et la confusion qu'elles entraînent dans un couple.",
+        "en": "Deals with Alzheimer's disease, memory loss, old age and the confusion they bring into a couple's life.",
+        "es": "Evoca la enfermedad de Alzheimer, la pérdida de memoria, la vejez y la confusión que provocan en una pareja."
+      }
+    },
+    {
       "id": "037",
       "titre": {
         "fr": "Qui était la Bête ?",
@@ -1133,7 +1133,7 @@
         "en": "",
         "es": ""
       },
-      "dossier": "037 Qui etait la Bete",
+      "dossier": "037 Qui etait la_Bete",
       "style": "Folk-rock celtique · Récit",
       "bpm": 136,
       "duree": "~6:05",
