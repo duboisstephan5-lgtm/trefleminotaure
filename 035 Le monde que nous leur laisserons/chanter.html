@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Le monde que nous leur laisserons — Paroles</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#10121c; background-image: radial-gradient(circle at 50% 0%, #1c2038, #08090f 80%); font-family:'Cormorant Garamond', serif; }
+  .page { max-width:960px; margin:30px auto; background:#f5ecd7; border:3px solid #4a5a8f; border-radius:10px; padding:30px clamp(14px,4vw,44px) 50px; }
+  header { text-align:center; margin-bottom:20px; }
+  header h1 { font-family:'Cinzel', serif; color:#1c2038; font-size:1.6rem; margin-bottom:4px; }
+  .meta { color:#4a5a8f; font-size:.95rem; }
+  .controls { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; margin:18px 0 26px; }
+  .ctrl-group { display:flex; gap:6px; align-items:center; }
+  .ctrl-group label { font-size:.85rem; color:#3d4a70; margin-right:4px; }
+  button.langbtn, button.speedbtn { font-family:'Cinzel', serif; font-size:.8rem; padding:6px 14px; border-radius:6px; border:1px solid #8a9ac9; background:#fff; cursor:pointer; }
+  button.langbtn.active, button.speedbtn.active { background:#2e3f7a; color:#fff; }
+  .sec { margin-bottom:26px; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+  .section-label { font-family:'Cinzel', serif; font-weight:600; color:#1c2038; font-size:1rem; }
+  .voice-badge { font-size:.72rem; color:#fff; background:#b8962e; border-radius:10px; padding:2px 10px; }
+  .playbtn { margin-left:auto; border:none; background:#2e3f7a; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer; font-size:.85rem; }
+  .tagrow { font-size:.78rem; font-style:italic; color:#b8962e; opacity:.85; margin:4px 0; }
+  .lyric-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-bottom:6px; font-size:1.15rem; font-style:italic; }
+  .lyric-row.ghost { opacity:.75; }
+  .col { padding:4px 8px; border-radius:4px; }
+  .col.fr { background:#e8f0fc; }
+  .col.es { background:#f5ead5; }
+  .col.en { background:#fce8ec; }
+  body.show-fr .col.es, body.show-fr .col.en { display:none; }
+  body.show-fr .lyric-row { grid-template-columns:1fr; }
+  body.show-es .col.fr, body.show-es .col.en { display:none; }
+  body.show-es .lyric-row { grid-template-columns:1fr; }
+  body.show-en .col.fr, body.show-en .col.es { display:none; }
+  body.show-en .lyric-row { grid-template-columns:1fr; }
+  footer { text-align:center; margin-top:34px; color:#3d4a70; font-size:.85rem; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec.instr { opacity:.5; font-style:italic; }
+  .instr-note { font-size:1rem; font-style:italic; color:#3d4a70; }
+</style>
+</head>
+<body class="show-fr">
+<div class="page">
+  <header>
+    <h1>Le monde que nous leur laisserons <span style="opacity:.5;">/ El mundo que les dejaremos / The World We’ll Leave Behind</span></h1>
+    <div class="meta">Folk acoustique · Reggae roots · Duo et voix d&#x27;enfants · Trèfle &amp; Minotaure</div>
+    <div class="meta">🇫🇷 68 BPM · Sol majeur · 4:54 &nbsp;|&nbsp; 🇪🇸 68 BPM · Sol majeur · 5:00 &nbsp;|&nbsp; 🇬🇧 65 BPM · Sol majeur · 4:48</div>
+  </header>
+
+  <div class="controls">
+    <div class="ctrl-group">
+      <label>Langue :</label>
+      <button class="langbtn" onclick="setLang('all')">Trilingue</button>
+      <button class="langbtn active" onclick="setLang('fr')">🇫🇷 Français</button>
+      <button class="langbtn" onclick="setLang('es')">🇪🇸 Español</button>
+      <button class="langbtn" onclick="setLang('en')">🇬🇧 English</button>
+    </div>
+    <div class="ctrl-group">
+      <label>Vitesse :</label>
+      <button class="speedbtn" onclick="setSpeed(0.7)">× 0.7</button>
+      <button class="speedbtn active" onclick="setSpeed(0.9)">× 0.9</button>
+      <button class="speedbtn" onclick="setSpeed(1.0)">× 1.0</button>
+    </div>
+  </div>
+
+<section class="sec instr" id="sec-intro">
+    <div class="sec-head">
+      <span class="section-label">Intro / Intro / Intro</span>
+    </div>
+<div class="instr-note">Instrumental — guitare acoustique seule, arpèges</div>
+  </section>
+<section class="sec" id="sec-verse1">
+    <div class="sec-head">
+      <span class="section-label">Couplet 1 / Estrofa 1 / Verse 1</span>
+      <span class="voice-badge">Trèfle + Minotaure</span>
+      <button class="playbtn" onclick="playSec('verse1')">▶</button>
+    </div>
+<div class="tagrow">[TRÈFLE PUIS MINOTAURE — intime, la guitare 2 entre doucement]</div>
+<div class="lyric-row ">
+      <div class="col fr">On a dressé des murs,</div>
+      <div class="col es">Levantamos muros</div>
+      <div class="col en">We built up walls so high</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Là où l&#x27;on pouvait bâtir des ponts.</div>
+      <div class="col es">Donde pudimos tender puentes</div>
+      <div class="col en">Where we could have built a bridge instead</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On a laissé parler les armes,</div>
+      <div class="col es">Dejamos hablar a las armas</div>
+      <div class="col en">We let the weapons do the talking</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand il fallait écouter les raisons.</div>
+      <div class="col es">Cuando debimos escuchar la razón</div>
+      <div class="col en">When we should have heard what reason said</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On a parfois perdu la mémoire,</div>
+      <div class="col es">A veces perdimos la memoria</div>
+      <div class="col en">We let the memory slip away</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">De ceux qui ont souffert avant nous.</div>
+      <div class="col es">De quienes sufrieron tiempo atrás</div>
+      <div class="col en">Of all the ones who suffered long before</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et l&#x27;on recommence les mêmes histoires,</div>
+      <div class="col es">Y repetimos la misma historia</div>
+      <div class="col en">And we keep telling the same old stories</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Comme si rien ne nous avait rendu fous.</div>
+      <div class="col es">Como si nada pudiera cambiar</div>
+      <div class="col en">As if we&#x27;d never learned from war</div>
+    </div>
+  </section>
+<section class="sec" id="sec-kids1">
+    <div class="sec-head">
+      <span class="section-label">Interlude des enfants 1 / Interludio de los niños 1 / Children’s interlude 1</span>
+      <span class="voice-badge">Enfants — parlé</span>
+      <button class="playbtn" onclick="playSec('kids1')">▶</button>
+    </div>
+<div class="tagrow">[ENFANTS — PARLÉ, les guitares s’adoucissent]</div>
+<div class="lyric-row ">
+      <div class="col fr">Et si on n&#x27;y arrive pas ?</div>
+      <div class="col es">¿Y si no lo logramos?</div>
+      <div class="col en">What if we can&#x27;t make it right?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et si le monde ne change pas ?</div>
+      <div class="col es">¿Y si el mundo no cambia jamás?</div>
+      <div class="col en">What if the world never changes?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Alors on recommence,</div>
+      <div class="col es">Pues volvemos a empezar</div>
+      <div class="col en">Then we just start again</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Un petit peu, chaque fois.</div>
+      <div class="col es">Un poquito, una vez más</div>
+      <div class="col en">A little bit, every time</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus">
+    <div class="sec-head">
+      <span class="section-label">Refrain 1 / Estribillo 1 / Chorus 1</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('chorus')">▶</button>
+    </div>
+<div class="tagrow">[DUO — harmonies douces, deux guitares]</div>
+<div class="lyric-row ">
+      <div class="col fr">Le monde que nous leur laisserons</div>
+      <div class="col es">El mundo que les dejaremos</div>
+      <div class="col en">The world we&#x27;ll leave behind for them</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ne se construira pas tout seul.</div>
+      <div class="col es">No se va a construir solo</div>
+      <div class="col en">Won&#x27;t build itself alone</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il faudra plus que des discours,</div>
+      <div class="col es">Hará falta más que discursos</div>
+      <div class="col en">It&#x27;s gonna take more than speeches</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Plus que des promesses et des mots.</div>
+      <div class="col es">Más que promesas y palabras</div>
+      <div class="col en">More than promises we&#x27;ve known</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais si chacun tend une main,</div>
+      <div class="col es">Pero si cada cual tiende una mano</div>
+      <div class="col en">But if we each reach out a hand</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Si l&#x27;on apprend à se comprendre,</div>
+      <div class="col es">Si aprendemos a entendernos</div>
+      <div class="col en">If we learn to understand</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Nos enfants auront moins froid</div>
+      <div class="col es">Nuestros hijos tendrán menos frío</div>
+      <div class="col en">Our children won&#x27;t be cold</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Dans le monde qu&#x27;ils devront prendre.</div>
+      <div class="col es">En el mundo que les dejemos</div>
+      <div class="col en">In the world they&#x27;ll soon call home</div>
+    </div>
+  </section>
+<section class="sec" id="sec-verse2">
+    <div class="sec-head">
+      <span class="section-label">Couplet 2 / Estrofa 2 / Verse 2</span>
+      <span class="voice-badge">Minotaure + Trèfle</span>
+      <button class="playbtn" onclick="playSec('verse2')">▶</button>
+    </div>
+<div class="tagrow">[MINOTAURE PUIS TRÈFLE — arpèges et notes graves]</div>
+<div class="lyric-row ">
+      <div class="col fr">On apprend parfois à avoir peur,</div>
+      <div class="col es">A veces aprendemos a temer</div>
+      <div class="col en">Sometimes we learn to be afraid</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">De celui qui ne nous ressemble pas.</div>
+      <div class="col es">Al que no se nos parece</div>
+      <div class="col en">Of the ones who don&#x27;t look like we do</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On juge une couleur, une origine,</div>
+      <div class="col es">Juzgamos un color, un origen</div>
+      <div class="col en">We judge a color or a homeland</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Sans connaître le cœur qui bat là-bas.</div>
+      <div class="col es">Sin ver el corazón que hay detrás</div>
+      <div class="col en">Never seeing the heart inside</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais les différences ne sont pas des frontières,</div>
+      <div class="col es">Pero las diferencias no son fronteras</div>
+      <div class="col en">But differences aren&#x27;t borders</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Elles peuvent devenir des chemins.</div>
+      <div class="col es">Pueden volverse caminos</div>
+      <div class="col en">They can open up a road</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il suffit parfois d&#x27;ouvrir une porte,</div>
+      <div class="col es">Basta a veces con abrir una puerta</div>
+      <div class="col en">Sometimes you only need to open a door</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et de découvrir qu&#x27;on se ressemble bien.</div>
+      <div class="col es">Para ver cuánto nos parecemos</div>
+      <div class="col en">To find we&#x27;re more alike than we were told</div>
+    </div>
+  </section>
+<section class="sec" id="sec-kids2">
+    <div class="sec-head">
+      <span class="section-label">Interlude des enfants 2 / Interludio de los niños 2 / Children’s interlude 2</span>
+      <span class="voice-badge">Enfants — parlé</span>
+      <button class="playbtn" onclick="playSec('kids2')">▶</button>
+    </div>
+<div class="tagrow">[ENFANTS — PARLÉ, accompagnement léger]</div>
+<div class="lyric-row ">
+      <div class="col fr">Pourquoi certains ont peur des autres ?</div>
+      <div class="col es">¿Por qué algunos temen a los otros?</div>
+      <div class="col en">Why are some people scared of others?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Pourquoi se faire autant de mal ?</div>
+      <div class="col es">¿Por qué nos hacemos tanto mal?</div>
+      <div class="col en">Why do we hurt each other so?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Peut-être qu&#x27;ils n&#x27;ont pas appris</div>
+      <div class="col es">Quizás nadie les enseñó</div>
+      <div class="col en">Maybe nobody ever taught them</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qu&#x27;on peut être différents et égaux.</div>
+      <div class="col es">Que podemos ser distintos e iguales</div>
+      <div class="col en">We can be different and equal, you know</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus2">
+    <div class="sec-head">
+      <span class="section-label">Refrain 2 / Estribillo 2 / Chorus 2</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('chorus2')">▶</button>
+    </div>
+<div class="tagrow">[DUO — les deux guitares dialoguent]</div>
+<div class="lyric-row ">
+      <div class="col fr">Le monde que nous leur laisserons</div>
+      <div class="col es">El mundo que les dejaremos</div>
+      <div class="col en">The world we&#x27;ll leave behind for them</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ne se construira pas tout seul.</div>
+      <div class="col es">No se va a construir solo</div>
+      <div class="col en">Won&#x27;t build itself alone</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il faudra plus que des discours,</div>
+      <div class="col es">Hará falta más que discursos</div>
+      <div class="col en">It&#x27;s gonna take more than speeches</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Plus que des promesses et des mots.</div>
+      <div class="col es">Más que promesas y palabras</div>
+      <div class="col en">More than promises we&#x27;ve known</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais si chacun tend une main,</div>
+      <div class="col es">Pero si cada cual tiende una mano</div>
+      <div class="col en">But if we each reach out a hand</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Si l&#x27;on apprend à se comprendre,</div>
+      <div class="col es">Si aprendemos a entendernos</div>
+      <div class="col en">If we learn to understand</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Nos enfants auront moins froid</div>
+      <div class="col es">Nuestros hijos tendrán menos frío</div>
+      <div class="col en">Our children won&#x27;t be cold</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Dans le monde qu&#x27;ils devront prendre.</div>
+      <div class="col es">En el mundo que les dejemos</div>
+      <div class="col en">In the world they&#x27;ll soon call home</div>
+    </div>
+  </section>
+<section class="sec" id="sec-verse3">
+    <div class="sec-head">
+      <span class="section-label">Couplet 3 / Estrofa 3 / Verse 3</span>
+      <span class="voice-badge">Trèfle + Minotaure + Duo</span>
+      <button class="playbtn" onclick="playSec('verse3')">▶</button>
+    </div>
+<div class="tagrow">[ARRANGEMENT PLUS AÉRÉ — sans montée dramatique]</div>
+<div class="lyric-row ">
+      <div class="col fr">On ne peut pas arrêter les guerres,</div>
+      <div class="col es">No podemos parar las guerras</div>
+      <div class="col en">We can&#x27;t stop every war</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ni commander à ceux qui ont le pouvoir.</div>
+      <div class="col es">Ni mandar a los que tienen el poder</div>
+      <div class="col en">Or command the ones in power</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On ne peut pas réparer la Terre</div>
+      <div class="col es">No podemos sanar la Tierra</div>
+      <div class="col en">We can&#x27;t heal the Earth</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">En un seul jour, en un seul soir.</div>
+      <div class="col es">En un solo día, en un atardecer</div>
+      <div class="col en">In a single day, a single hour</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais on peut apprendre à nos enfants</div>
+      <div class="col es">Pero podemos enseñar a nuestros hijos</div>
+      <div class="col en">But we can teach our children</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">À ne pas répondre à la haine par la haine.</div>
+      <div class="col es">A no responder al odio con más odio</div>
+      <div class="col en">Not to answer hate with hate</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">À respecter la vie, à prendre le temps,</div>
+      <div class="col es">A respetar la vida, a tomarse su tiempo</div>
+      <div class="col en">To cherish life, to take their time</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">À ne pas faire aux autres ce qui nous peine.</div>
+      <div class="col es">A no herir al otro, a ser su apoyo</div>
+      <div class="col en">To lend a hand and not to wait</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">La Terre ne nous appartient pas,</div>
+      <div class="col es">La Tierra no nos pertenece</div>
+      <div class="col en">The Earth was never ours to own</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Elle nous accueille pour un instant.</div>
+      <div class="col es">Nos recibe solo un instante</div>
+      <div class="col en">She only holds us for a while</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et derrière chacun de nos pas,</div>
+      <div class="col es">Y tras cada paso que damos</div>
+      <div class="col en">And behind every step we take</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il y a déjà ceux qui viendront après.</div>
+      <div class="col es">Vendrán quienes sigan nuestros pasos</div>
+      <div class="col en">Come those who&#x27;ll walk the road ahead</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Un peu de sagesse,</div>
+      <div class="col es">Un poco de sabiduría</div>
+      <div class="col en">A little wisdom</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Un peu de conscience,</div>
+      <div class="col es">Un poco de conciencia</div>
+      <div class="col en">A little care</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et peut-être un peu plus d&#x27;espérance.</div>
+      <div class="col es">Y quizás un poco más de esperanza</div>
+      <div class="col en">And maybe a little more hope to share</div>
+    </div>
+  </section>
+<section class="sec" id="sec-kids3">
+    <div class="sec-head">
+      <span class="section-label">Interlude des enfants 3 / Interludio de los niños 3 / Children’s interlude 3</span>
+      <span class="voice-badge">Enfants — parlé</span>
+      <button class="playbtn" onclick="playSec('kids3')">▶</button>
+    </div>
+<div class="tagrow">[ENFANTS — PARLÉ, guitare 1 seule puis retour de la guitare 2]</div>
+<div class="lyric-row ">
+      <div class="col fr">Et si on essayait ensemble ?</div>
+      <div class="col es">¿Y si lo intentamos juntos?</div>
+      <div class="col en">What if we tried it together?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Même si c&#x27;est petit ?</div>
+      <div class="col es">¿Aunque sea pequeño?</div>
+      <div class="col en">Even if it&#x27;s small?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Une pierre… puis une autre…</div>
+      <div class="col es">Una piedra… y otra…</div>
+      <div class="col en">One stone… then another…</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et après, ça fait un chemin.</div>
+      <div class="col es">Y después, ya es un camino</div>
+      <div class="col en">And soon there&#x27;s a path for all</div>
+    </div>
+  </section>
+<section class="sec" id="sec-final">
+    <div class="sec-head">
+      <span class="section-label">Refrain final / Estribillo final / Final chorus</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('final')">▶</button>
+    </div>
+<div class="tagrow">[DUO — doux et retenu]</div>
+<div class="lyric-row ">
+      <div class="col fr">Nous ne verrons peut-être jamais</div>
+      <div class="col es">Quizás nunca lleguemos a ver</div>
+      <div class="col en">We may never get to see</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Le monde dont nous avons rêvé.</div>
+      <div class="col es">El mundo que siempre soñamos</div>
+      <div class="col en">The world we&#x27;ve dreamed of all along</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais nous pouvons le commencer,</div>
+      <div class="col es">Pero hoy podemos empezar</div>
+      <div class="col en">But we can start to build it now</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Pour ceux qui viendront après.</div>
+      <div class="col es">A construirlo para los que vendrán</div>
+      <div class="col en">For the ones who&#x27;ll carry on</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Le monde que nous leur laisserons,</div>
+      <div class="col es">El mundo que les dejaremos</div>
+      <div class="col en">The world we&#x27;ll leave behind for them</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">C&#x27;est aujourd&#x27;hui qu&#x27;il prend racine.</div>
+      <div class="col es">Hoy empieza a echar raíz</div>
+      <div class="col en">Is taking root right here</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Dans nos gestes et nos attentions,</div>
+      <div class="col es">En nuestros gestos y cuidados</div>
+      <div class="col en">In the little things we do</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Dans chaque main que l&#x27;on devine.</div>
+      <div class="col es">En cada mano tendida aquí</div>
+      <div class="col en">In every hand that&#x27;s drawing near</div>
+    </div>
+  </section>
+<section class="sec" id="sec-outro">
+    <div class="sec-head">
+      <span class="section-label">Outro / Outro / Outro</span>
+      <span class="voice-badge">Enfants + Minotaure — parlé</span>
+      <button class="playbtn" onclick="playSec('outro')">▶</button>
+    </div>
+<div class="tagrow">[PARLÉ — guitare 1 seule, la dernière note résonne]</div>
+<div class="lyric-row ">
+      <div class="col fr">Minotaure…</div>
+      <div class="col es">Minotaure…</div>
+      <div class="col en">Minotaure…</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu crois qu&#x27;on va y arriver ?</div>
+      <div class="col es">¿Crees que lo vamos a lograr?</div>
+      <div class="col en">Do you think we&#x27;ll make it?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je ne sais pas, petit.</div>
+      <div class="col es">No lo sé, pequeña.</div>
+      <div class="col en">I don&#x27;t know, little one.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais on peut commencer.</div>
+      <div class="col es">Pero podemos empezar.</div>
+      <div class="col en">But we can start.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ensemble ?</div>
+      <div class="col es">¿Juntos?</div>
+      <div class="col en">Together?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ensemble.</div>
+      <div class="col es">Juntos.</div>
+      <div class="col en">Together.</div>
+    </div>
+  </section>
+  <footer>www.trefleminotaure.com · © 2026 Trèfle &amp; Minotaure</footer>
+</div>
+
+<script>
+const SECS = {
+  "verse1": {
+    "fr": "On a dressé des murs, Là où l'on pouvait bâtir des ponts. On a laissé parler les armes, Quand il fallait écouter les raisons. On a parfois perdu la mémoire, De ceux qui ont souffert avant nous. Et l'on recommence les mêmes histoires, Comme si rien ne nous avait rendu fous.",
+    "es": "Levantamos muros Donde pudimos tender puentes Dejamos hablar a las armas Cuando debimos escuchar la razón A veces perdimos la memoria De quienes sufrieron tiempo atrás Y repetimos la misma historia Como si nada pudiera cambiar",
+    "en": "We built up walls so high Where we could have built a bridge instead We let the weapons do the talking When we should have heard what reason said We let the memory slip away Of all the ones who suffered long before And we keep telling the same old stories As if we'd never learned from war"
+  },
+  "kids1": {
+    "fr": "Et si on n'y arrive pas ? Et si le monde ne change pas ? Alors on recommence, Un petit peu, chaque fois.",
+    "es": "¿Y si no lo logramos? ¿Y si el mundo no cambia jamás? Pues volvemos a empezar Un poquito, una vez más",
+    "en": "What if we can't make it right? What if the world never changes? Then we just start again A little bit, every time"
+  },
+  "chorus": {
+    "fr": "Le monde que nous leur laisserons Ne se construira pas tout seul. Il faudra plus que des discours, Plus que des promesses et des mots. Mais si chacun tend une main, Si l'on apprend à se comprendre, Nos enfants auront moins froid Dans le monde qu'ils devront prendre.",
+    "es": "El mundo que les dejaremos No se va a construir solo Hará falta más que discursos Más que promesas y palabras Pero si cada cual tiende una mano Si aprendemos a entendernos Nuestros hijos tendrán menos frío En el mundo que les dejemos",
+    "en": "The world we'll leave behind for them Won't build itself alone It's gonna take more than speeches More than promises we've known But if we each reach out a hand If we learn to understand Our children won't be cold In the world they'll soon call home"
+  },
+  "verse2": {
+    "fr": "On apprend parfois à avoir peur, De celui qui ne nous ressemble pas. On juge une couleur, une origine, Sans connaître le cœur qui bat là-bas. Mais les différences ne sont pas des frontières, Elles peuvent devenir des chemins. Il suffit parfois d'ouvrir une porte, Et de découvrir qu'on se ressemble bien.",
+    "es": "A veces aprendemos a temer Al que no se nos parece Juzgamos un color, un origen Sin ver el corazón que hay detrás Pero las diferencias no son fronteras Pueden volverse caminos Basta a veces con abrir una puerta Para ver cuánto nos parecemos",
+    "en": "Sometimes we learn to be afraid Of the ones who don't look like we do We judge a color or a homeland Never seeing the heart inside But differences aren't borders They can open up a road Sometimes you only need to open a door To find we're more alike than we were told"
+  },
+  "kids2": {
+    "fr": "Pourquoi certains ont peur des autres ? Pourquoi se faire autant de mal ? Peut-être qu'ils n'ont pas appris Qu'on peut être différents et égaux.",
+    "es": "¿Por qué algunos temen a los otros? ¿Por qué nos hacemos tanto mal? Quizás nadie les enseñó Que podemos ser distintos e iguales",
+    "en": "Why are some people scared of others? Why do we hurt each other so? Maybe nobody ever taught them We can be different and equal, you know"
+  },
+  "chorus2": {
+    "fr": "Le monde que nous leur laisserons Ne se construira pas tout seul. Il faudra plus que des discours, Plus que des promesses et des mots. Mais si chacun tend une main, Si l'on apprend à se comprendre, Nos enfants auront moins froid Dans le monde qu'ils devront prendre.",
+    "es": "El mundo que les dejaremos No se va a construir solo Hará falta más que discursos Más que promesas y palabras Pero si cada cual tiende una mano Si aprendemos a entendernos Nuestros hijos tendrán menos frío En el mundo que les dejemos",
+    "en": "The world we'll leave behind for them Won't build itself alone It's gonna take more than speeches More than promises we've known But if we each reach out a hand If we learn to understand Our children won't be cold In the world they'll soon call home"
+  },
+  "verse3": {
+    "fr": "On ne peut pas arrêter les guerres, Ni commander à ceux qui ont le pouvoir. On ne peut pas réparer la Terre En un seul jour, en un seul soir. Mais on peut apprendre à nos enfants À ne pas répondre à la haine par la haine. À respecter la vie, à prendre le temps, À ne pas faire aux autres ce qui nous peine. La Terre ne nous appartient pas, Elle nous accueille pour un instant. Et derrière chacun de nos pas, Il y a déjà ceux qui viendront après. Un peu de sagesse, Un peu de conscience, Et peut-être un peu plus d'espérance.",
+    "es": "No podemos parar las guerras Ni mandar a los que tienen el poder No podemos sanar la Tierra En un solo día, en un atardecer Pero podemos enseñar a nuestros hijos A no responder al odio con más odio A respetar la vida, a tomarse su tiempo A no herir al otro, a ser su apoyo La Tierra no nos pertenece Nos recibe solo un instante Y tras cada paso que damos Vendrán quienes sigan nuestros pasos Un poco de sabiduría Un poco de conciencia Y quizás un poco más de esperanza",
+    "en": "We can't stop every war Or command the ones in power We can't heal the Earth In a single day, a single hour But we can teach our children Not to answer hate with hate To cherish life, to take their time To lend a hand and not to wait The Earth was never ours to own She only holds us for a while And behind every step we take Come those who'll walk the road ahead A little wisdom A little care And maybe a little more hope to share"
+  },
+  "kids3": {
+    "fr": "Et si on essayait ensemble ? Même si c'est petit ? Une pierre… puis une autre… Et après, ça fait un chemin.",
+    "es": "¿Y si lo intentamos juntos? ¿Aunque sea pequeño? Una piedra… y otra… Y después, ya es un camino",
+    "en": "What if we tried it together? Even if it's small? One stone… then another… And soon there's a path for all"
+  },
+  "final": {
+    "fr": "Nous ne verrons peut-être jamais Le monde dont nous avons rêvé. Mais nous pouvons le commencer, Pour ceux qui viendront après. Le monde que nous leur laisserons, C'est aujourd'hui qu'il prend racine. Dans nos gestes et nos attentions, Dans chaque main que l'on devine.",
+    "es": "Quizás nunca lleguemos a ver El mundo que siempre soñamos Pero hoy podemos empezar A construirlo para los que vendrán El mundo que les dejaremos Hoy empieza a echar raíz En nuestros gestos y cuidados En cada mano tendida aquí",
+    "en": "We may never get to see The world we've dreamed of all along But we can start to build it now For the ones who'll carry on The world we'll leave behind for them Is taking root right here In the little things we do In every hand that's drawing near"
+  },
+  "outro": {
+    "fr": "Minotaure… Tu crois qu'on va y arriver ? Je ne sais pas, petit. Mais on peut commencer. Ensemble ? Ensemble.",
+    "es": "Minotaure… ¿Crees que lo vamos a lograr? No lo sé, pequeña. Pero podemos empezar. ¿Juntos? Juntos.",
+    "en": "Minotaure… Do you think we'll make it? I don't know, little one. But we can start. Together? Together."
+  }
+}
+;
+const LANG_MAP = { fr:"fr-FR", es:"es-ES", en:"en-GB" };
+let curLang = "fr";
+let curSpeed = 0.9;
+function setLang(l){
+  document.body.classList.remove("show-fr","show-es","show-en");
+  document.querySelectorAll(".langbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+  if (l==="all") { curLang="fr"; } else { document.body.classList.add("show-"+l); curLang=l; }
+}
+function setSpeed(v){
+  curSpeed = v;
+  document.querySelectorAll(".speedbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+}
+function playSec(id){
+  const txt = SECS[id][curLang];
+  if (!txt || !("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(txt);
+  u.lang = LANG_MAP[curLang];
+  u.rate = curSpeed;
+  window.speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "id": "A COMPLETER",
+  "dossier": "Quand_la_memoire_s_en_mele",
+  "titre": {
+    "fr": "Quand la mémoire s'en mêle",
+    "es": "Cuando la memoria se enreda",
+    "en": "When Memory Meddles"
+  },
+  "soustitre": {
+    "es": "Cuando la memoria se enreda",
+    "en": "When Memory Meddles"
+  },
+  "style": "Pop alternative électro · Rock sombre minimaliste",
+  "bpm": 108,
+  "duree": "4:34",
+  "config": "duo",
+  "album": "A COMPLETER",
+  "sensible": true,
+  "themes": [
+    "maladie d'Alzheimer",
+    "mémoire",
+    "vieillesse",
+    "amour",
+    "couple"
+  ]
+}

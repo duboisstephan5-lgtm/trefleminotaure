@@ -1,0 +1,27 @@
+{
+  "id": "A COMPLETER",
+  "dossier": "Le_yin_et_le_yang",
+  "titre": {
+    "fr": "Le yin et le yang, l’ombre et la lumière",
+    "es": "El yin y el yang, la sombra y la luz",
+    "en": "Yin and Yang, the Shadow and the Light"
+  },
+  "soustitre": {
+    "es": "El yin y el yang, la sombra y la luz",
+    "en": "Yin and Yang, the Shadow and the Light"
+  },
+  "style": "Rock alternatif cinématique · Blues rock",
+  "bpm": 76,
+  "duree": "5:30",
+  "config": "solo",
+  "album": "A COMPLETER",
+  "sensible": true,
+  "themes": [
+    "amour",
+    "couple",
+    "fibromyalgie",
+    "douleurs chroniques",
+    "traumatisme",
+    "résilience"
+  ]
+}

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Quand la mémoire s&#x27;en mêle — Paroles</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#10121c; background-image: radial-gradient(circle at 50% 0%, #1c2038, #08090f 80%); font-family:'Cormorant Garamond', serif; }
+  .page { max-width:960px; margin:30px auto; background:#f5ecd7; border:3px solid #4a5a8f; border-radius:10px; padding:30px clamp(14px,4vw,44px) 50px; }
+  header { text-align:center; margin-bottom:20px; }
+  header h1 { font-family:'Cinzel', serif; color:#1c2038; font-size:1.6rem; margin-bottom:4px; }
+  .meta { color:#4a5a8f; font-size:.95rem; }
+  .controls { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; margin:18px 0 26px; }
+  .ctrl-group { display:flex; gap:6px; align-items:center; }
+  .ctrl-group label { font-size:.85rem; color:#3d4a70; margin-right:4px; }
+  button.langbtn, button.speedbtn { font-family:'Cinzel', serif; font-size:.8rem; padding:6px 14px; border-radius:6px; border:1px solid #8a9ac9; background:#fff; cursor:pointer; }
+  button.langbtn.active, button.speedbtn.active { background:#2e3f7a; color:#fff; }
+  .sec { margin-bottom:26px; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+  .section-label { font-family:'Cinzel', serif; font-weight:600; color:#1c2038; font-size:1rem; }
+  .voice-badge { font-size:.72rem; color:#fff; background:#b8962e; border-radius:10px; padding:2px 10px; }
+  .playbtn { margin-left:auto; border:none; background:#2e3f7a; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer; font-size:.85rem; }
+  .tagrow { font-size:.78rem; font-style:italic; color:#b8962e; opacity:.85; margin:4px 0; }
+  .lyric-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-bottom:6px; font-size:1.15rem; font-style:italic; }
+  .lyric-row.ghost { opacity:.75; }
+  .col { padding:4px 8px; border-radius:4px; }
+  .col.fr { background:#e8f0fc; }
+  .col.es { background:#f5ead5; }
+  .col.en { background:#fce8ec; }
+  body.show-fr .col.es, body.show-fr .col.en { display:none; }
+  body.show-fr .lyric-row { grid-template-columns:1fr; }
+  body.show-es .col.fr, body.show-es .col.en { display:none; }
+  body.show-es .lyric-row { grid-template-columns:1fr; }
+  body.show-en .col.fr, body.show-en .col.es { display:none; }
+  body.show-en .lyric-row { grid-template-columns:1fr; }
+  footer { text-align:center; margin-top:34px; color:#3d4a70; font-size:.85rem; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec.instr { opacity:.5; font-style:italic; }
+  .instr-note { font-size:1rem; font-style:italic; color:#3d4a70; }
+</style>
+</head>
+<body class="show-fr">
+<div class="page">
+  <header>
+    <h1>Quand la mémoire s&#x27;en mêle <span style="opacity:.5;">/ Cuando la memoria se enreda / When Memory Meddles</span></h1>
+    <div class="meta">Pop alternative électro · Rock sombre minimaliste · Trèfle &amp; Minotaure</div>
+    <div class="meta">🇫🇷 108 BPM · Mi mineur · 4:34 &nbsp;|&nbsp; 🇪🇸 108 BPM · Sol mineur · 4:00 &nbsp;|&nbsp; 🇬🇧 108 BPM · Sol mineur · 4:30</div>
+  </header>
+
+  <div class="controls">
+    <div class="ctrl-group">
+      <label>Langue :</label>
+      <button class="langbtn" onclick="setLang('all')">Trilingue</button>
+      <button class="langbtn active" onclick="setLang('fr')">🇫🇷 Français</button>
+      <button class="langbtn" onclick="setLang('es')">🇪🇸 Español</button>
+      <button class="langbtn" onclick="setLang('en')">🇬🇧 English</button>
+    </div>
+    <div class="ctrl-group">
+      <label>Vitesse :</label>
+      <button class="speedbtn" onclick="setSpeed(0.7)">× 0.7</button>
+      <button class="speedbtn active" onclick="setSpeed(0.9)">× 0.9</button>
+      <button class="speedbtn" onclick="setSpeed(1.0)">× 1.0</button>
+    </div>
+  </div>
+
+<section class="sec" id="sec-intro">
+    <div class="sec-head">
+      <span class="section-label">Intro / Intro / Intro</span>
+      <span class="voice-badge">Trèfle + Minotaure — parlé</span>
+      <button class="playbtn" onclick="playSec('intro')">▶</button>
+    </div>
+<div class="tagrow">[DIALOGUE PARLÉ — basse seule, notes espacées]</div>
+<div class="lyric-row ">
+      <div class="col fr">J&#x27;avais quelque chose à te dire…</div>
+      <div class="col es">Tenía algo que decirte…</div>
+      <div class="col en">I had something to tell you…</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Attends… ça va me revenir.</div>
+      <div class="col es">Espera… ya me vendrá.</div>
+      <div class="col en">Wait… it&#x27;s coming back to me.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu voulais me dire quelque chose ?</div>
+      <div class="col es">¿Querías decirme algo?</div>
+      <div class="col en">You wanted to tell me something?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Oui… mais je ne sais plus quoi.</div>
+      <div class="col es">Sí… pero ya no sé qué.</div>
+      <div class="col en">Yes… but I don&#x27;t know what.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-verse1">
+    <div class="sec-head">
+      <span class="section-label">Couplet 1 / Estrofa 1 / Verse 1</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('verse1')">▶</button>
+    </div>
+<div class="tagrow">[INTIME — on raconte une histoire]</div>
+<div class="lyric-row ">
+      <div class="col fr">Ce matin, tu cherchais tes lunettes,</div>
+      <div class="col es">Esta mañana buscabas tus gafas,</div>
+      <div class="col en">This morning you hunted your glasses,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Elles étaient posées sur ton nez.</div>
+      <div class="col es">Y ya las llevabas puestas.</div>
+      <div class="col en">They were perched on the end of your nose.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu as préparé deux assiettes,</div>
+      <div class="col es">Pusiste dos platos en la mesa,</div>
+      <div class="col en">You set out two plates on the table,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais tu ne savais plus qui allait manger.</div>
+      <div class="col es">Pero ya no sabías quién iba a comer.</div>
+      <div class="col en">But who was going to eat? Nobody knows.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu m&#x27;as demandé si je t&#x27;aimais,</div>
+      <div class="col es">Me preguntaste si te quería,</div>
+      <div class="col en">You asked me if I loved you,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Comme si c&#x27;était la première fois.</div>
+      <div class="col es">Como si fuera la primera vez.</div>
+      <div class="col en">As if it were the very first time.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">J&#x27;ai répondu que oui, bien sûr que oui,</div>
+      <div class="col es">Te dije que sí, claro que sí,</div>
+      <div class="col en">I said yes, of course, yes, I do,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais tu m&#x27;as demandé : pourquoi ?</div>
+      <div class="col es">Y tú me dijiste: ¿y por qué?</div>
+      <div class="col en">Then you looked at me and asked me: why?</div>
+    </div>
+  </section>
+<section class="sec" id="sec-pre">
+    <div class="sec-head">
+      <span class="section-label">Pré-refrain 1 / Pre-estribillo 1 / Pre-chorus 1</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('pre')">▶</button>
+    </div>
+<div class="tagrow">[LA TENSION MONTE]</div>
+<div class="lyric-row ">
+      <div class="col fr">Les heures s&#x27;en vont, les jours s&#x27;effacent,</div>
+      <div class="col es">Las horas se van, los días se borran,</div>
+      <div class="col en">The hours slip, the days erase,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Les visages changent de place.</div>
+      <div class="col es">Los rostros cambian de lugar.</div>
+      <div class="col en">The faces drift and change their place.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On cherche un mot, on cherche un nom,</div>
+      <div class="col es">Buscamos palabras, buscamos nombres,</div>
+      <div class="col en">We chase a word, we chase a name,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On perd le fil de la conversation.</div>
+      <div class="col es">Perdemos el hilo al conversar.</div>
+      <div class="col en">We lose the thread of conversation.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus">
+    <div class="sec-head">
+      <span class="section-label">Refrain 1 / Estribillo 1 / Chorus 1</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('chorus')">▶</button>
+    </div>
+<div class="tagrow">[ACCROCHE MÉLODIQUE]</div>
+<div class="lyric-row ">
+      <div class="col fr">Quand la mémoire s&#x27;en mêle,</div>
+      <div class="col es">Cuando la memoria se enreda,</div>
+      <div class="col en">When memory meddles,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui de nous deux perd le fil ?</div>
+      <div class="col es">¿Quién de los dos pierde el hilo?</div>
+      <div class="col en">Which of us has lost the thread?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît qui ?</div>
+      <div class="col es">¿Quién reconoce a quién?</div>
+      <div class="col en">Who still knows who?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît quoi ?</div>
+      <div class="col es">¿Quién reconoce qué?</div>
+      <div class="col en">Who still knows what?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand la mémoire nous appelle,</div>
+      <div class="col es">Cuando la memoria nos llama,</div>
+      <div class="col en">When memory calls us,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On cherche encore l&#x27;essentiel.</div>
+      <div class="col es">Buscamos aún lo esencial.</div>
+      <div class="col en">We still search for what matters most.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Est-ce moi qui te recherche,</div>
+      <div class="col es">¿Soy yo quien te está buscando,</div>
+      <div class="col en">Am I the one who&#x27;s searching for you,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ou est-ce toi qui me cherches ?</div>
+      <div class="col es">O eres tú quien me busca a mí?</div>
+      <div class="col en">Or are you the one searching for me?</div>
+    </div>
+  </section>
+<section class="sec" id="sec-verse2">
+    <div class="sec-head">
+      <span class="section-label">Couplet 2 / Estrofa 2 / Verse 2</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('verse2')">▶</button>
+    </div>
+<div class="tagrow">[INTIME — on raconte une histoire]</div>
+<div class="lyric-row ">
+      <div class="col fr">Tu racontes encore notre rencontre,</div>
+      <div class="col es">Cuentas de nuevo cómo nos conocimos,</div>
+      <div class="col en">You tell the story of how we met,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais tu changes un peu le décor.</div>
+      <div class="col es">Y cada vez cambia el lugar.</div>
+      <div class="col en">But every time the place is new.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Moi, je connais déjà cette histoire,</div>
+      <div class="col es">Yo ya me sé la historia entera,</div>
+      <div class="col en">I know that story, every part,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais je t&#x27;écoute comme avant.</div>
+      <div class="col es">Pero te escucho como antes.</div>
+      <div class="col en">Yet I listen as I always do.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Les enfants sont devenus grands,</div>
+      <div class="col es">Los hijos ya se hicieron grandes,</div>
+      <div class="col en">The children are all grown up now,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ils connaissent nos photographies.</div>
+      <div class="col es">Conocen nuestras fotografías.</div>
+      <div class="col en">They know our photographs by heart.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ils nous racontent nos printemps,</div>
+      <div class="col es">Nos cuentan nuestras primaveras,</div>
+      <div class="col en">They bring our springtime memories back,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ces petits bouts de notre vie.</div>
+      <div class="col es">Pedacitos de nuestras vidas.</div>
+      <div class="col en">Little pieces of our lives.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-pre2">
+    <div class="sec-head">
+      <span class="section-label">Pré-refrain 2 / Pre-estribillo 2 / Pre-chorus 2</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('pre2')">▶</button>
+    </div>
+<div class="tagrow">[LA TENSION MONTE]</div>
+<div class="lyric-row ">
+      <div class="col fr">Il y a des jours où tout s&#x27;embrouille,</div>
+      <div class="col es">Hay días en que todo se enreda,</div>
+      <div class="col en">Some days it all gets tangled up,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Où le présent perd son chemin.</div>
+      <div class="col es">Y el presente se ha extraviado.</div>
+      <div class="col en">The present loses track of time.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Un souvenir revient, puis s&#x27;écroule,</div>
+      <div class="col es">Vuelve un recuerdo y se derrumba,</div>
+      <div class="col en">A memory comes, then slips away,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Comme du sable entre les mains.</div>
+      <div class="col es">Como arena entre las manos.</div>
+      <div class="col en">Like sand between your hands and mine.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus2">
+    <div class="sec-head">
+      <span class="section-label">Refrain 2 / Estribillo 2 / Chorus 2</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('chorus2')">▶</button>
+    </div>
+<div class="tagrow">[ACCROCHE MÉLODIQUE]</div>
+<div class="lyric-row ">
+      <div class="col fr">Quand la mémoire s&#x27;en mêle,</div>
+      <div class="col es">Cuando la memoria se enreda,</div>
+      <div class="col en">When memory meddles,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui de nous deux perd le fil ?</div>
+      <div class="col es">¿Quién de los dos pierde el hilo?</div>
+      <div class="col en">Which of us has lost the thread?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît qui ?</div>
+      <div class="col es">¿Quién reconoce a quién?</div>
+      <div class="col en">Who still knows who?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît quoi ?</div>
+      <div class="col es">¿Quién reconoce qué?</div>
+      <div class="col en">Who still knows what?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand la mémoire nous appelle,</div>
+      <div class="col es">Cuando la memoria nos llama,</div>
+      <div class="col en">When memory calls us,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">On cherche encore l&#x27;essentiel.</div>
+      <div class="col es">Buscamos aún lo esencial.</div>
+      <div class="col en">We still search for what matters most.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Est-ce moi qui te recherche,</div>
+      <div class="col es">¿Soy yo quien te está buscando,</div>
+      <div class="col en">Am I the one who&#x27;s searching for you,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ou est-ce toi qui me cherches ?</div>
+      <div class="col es">O eres tú quien me busca a mí?</div>
+      <div class="col en">Or are you the one searching for me?</div>
+    </div>
+  </section>
+<section class="sec" id="sec-bridge">
+    <div class="sec-head">
+      <span class="section-label">Pont / Puente / Bridge</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('bridge')">▶</button>
+    </div>
+<div class="tagrow">[MONTÉE MUSICALE PROGRESSIVE]</div>
+<div class="lyric-row ">
+      <div class="col fr">On a rangé nos souvenirs,</div>
+      <div class="col es">Guardamos nuestros recuerdos</div>
+      <div class="col en">We packed our memories away</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Dans une brocante sans adresse.</div>
+      <div class="col es">En un mercadillo sin dirección.</div>
+      <div class="col en">In a flea market with no address.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il y a des rires qui veulent revenir,</div>
+      <div class="col es">Hay risas que quieren volver,</div>
+      <div class="col en">There&#x27;s laughter wanting back to play,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Des prénoms perdus dans la tendresse.</div>
+      <div class="col es">Nombres perdidos en la ternura.</div>
+      <div class="col en">And names still wrapped in tenderness.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et si demain tu m&#x27;oubliais,</div>
+      <div class="col es">Y si mañana me olvidaras,</div>
+      <div class="col en">And if tomorrow you forgot me,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je viendrais encore te raconter,</div>
+      <div class="col es">Vendría otra vez a contarte</div>
+      <div class="col en">I&#x27;d come back just to tell you so:</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qu&#x27;on a vécu, qu&#x27;on s&#x27;est aimés,</div>
+      <div class="col es">Que hemos vivido, que nos amamos,</div>
+      <div class="col en">That we have lived, that we have loved,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et qu&#x27;il nous reste à nous rencontrer.</div>
+      <div class="col es">Y que aún nos queda encontrarnos.</div>
+      <div class="col en">And we still have to meet, you know.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-final">
+    <div class="sec-head">
+      <span class="section-label">Refrain final / Estribillo final / Final chorus</span>
+      <span class="voice-badge">Duo</span>
+      <button class="playbtn" onclick="playSec('final')">▶</button>
+    </div>
+<div class="tagrow">[ÉMOTION — arrangement complet]</div>
+<div class="lyric-row ">
+      <div class="col fr">Quand la mémoire s&#x27;en mêle,</div>
+      <div class="col es">Cuando la memoria se enreda,</div>
+      <div class="col en">When memory meddles,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Même le temps perd ses repères.</div>
+      <div class="col es">Hasta el tiempo pierde el norte.</div>
+      <div class="col en">Even time forgets its way.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît qui ?</div>
+      <div class="col es">¿Quién reconoce a quién?</div>
+      <div class="col en">Who still knows who?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Qui reconnaît quoi ?</div>
+      <div class="col es">¿Quién reconoce qué?</div>
+      <div class="col en">Who still knows what?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et si nos souvenirs s&#x27;envolent,</div>
+      <div class="col es">Y si los recuerdos echan a volar,</div>
+      <div class="col en">And if our memories fly away,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Si nos histoires perdent leurs mots,</div>
+      <div class="col es">Si las historias pierden sus palabras,</div>
+      <div class="col en">If all our stories lose their names,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Il restera peut-être une épaule,</div>
+      <div class="col es">Quizá nos quede aún un hombro,</div>
+      <div class="col en">Perhaps a shoulder will remain,</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Une main posée sur notre peau.</div>
+      <div class="col es">Una mano posada en la piel.</div>
+      <div class="col en">A hand that still feels just the same.</div>
+    </div>
+  </section>
+<section class="sec" id="sec-outro">
+    <div class="sec-head">
+      <span class="section-label">Outro — dialogue / Outro — diálogo / Outro — dialogue</span>
+      <span class="voice-badge">Trèfle + Minotaure — parlé</span>
+      <button class="playbtn" onclick="playSec('outro')">▶</button>
+    </div>
+<div class="tagrow">[LA MUSIQUE S’ÉTEINT — dialogue sans musique, porte qui grince, puis silence absolu]</div>
+<div class="lyric-row ">
+      <div class="col fr">Tu sais… j&#x27;avais quelque chose à te dire.</div>
+      <div class="col es">Sabes… tenía algo que decirte.</div>
+      <div class="col en">You know… I had something to tell you.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ah oui ? Quoi donc ?</div>
+      <div class="col es">¿Ah, sí? ¿Qué cosa?</div>
+      <div class="col en">Oh yes? What was it?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je ne sais plus…</div>
+      <div class="col es">Ya no me acuerdo…</div>
+      <div class="col en">I don&#x27;t remember…</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ce n&#x27;est pas grave. On a le temps.</div>
+      <div class="col es">No pasa nada. Tenemos tiempo.</div>
+      <div class="col en">Never mind. We&#x27;ve got time.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu te souviens de notre anniversaire ?</div>
+      <div class="col es">¿Te acuerdas de nuestro aniversario?</div>
+      <div class="col en">Do you remember our anniversary?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Lequel ?</div>
+      <div class="col es">¿Cuál?</div>
+      <div class="col en">Which one?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Celui où tout a commencé.</div>
+      <div class="col es">Aquel en el que todo empezó.</div>
+      <div class="col en">The one where it all began.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Non… mais tu vas me raconter ?</div>
+      <div class="col es">No… ¿pero me lo vas a contar?</div>
+      <div class="col en">No… but you&#x27;ll tell me?</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Oui… bien sûr.</div>
+      <div class="col es">Sí… claro.</div>
+      <div class="col en">Yes… of course.</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Le 19 décembre 1915.</div>
+      <div class="col es">El diecinueve de diciembre de mil novecientos quince.</div>
+      <div class="col en">December nineteenth, nineteen fifteen.</div>
+    </div>
+  </section>
+  <footer>www.trefleminotaure.com · © 2026 Trèfle &amp; Minotaure</footer>
+</div>
+
+<script>
+const SECS = {
+  "intro": {
+    "fr": "J'avais quelque chose à te dire… Attends… ça va me revenir. Tu voulais me dire quelque chose ? Oui… mais je ne sais plus quoi.",
+    "es": "Tenía algo que decirte… Espera… ya me vendrá. ¿Querías decirme algo? Sí… pero ya no sé qué.",
+    "en": "I had something to tell you… Wait… it's coming back to me. You wanted to tell me something? Yes… but I don't know what."
+  },
+  "verse1": {
+    "fr": "Ce matin, tu cherchais tes lunettes, Elles étaient posées sur ton nez. Tu as préparé deux assiettes, Mais tu ne savais plus qui allait manger. Tu m'as demandé si je t'aimais, Comme si c'était la première fois. J'ai répondu que oui, bien sûr que oui, Mais tu m'as demandé : pourquoi ?",
+    "es": "Esta mañana buscabas tus gafas, Y ya las llevabas puestas. Pusiste dos platos en la mesa, Pero ya no sabías quién iba a comer. Me preguntaste si te quería, Como si fuera la primera vez. Te dije que sí, claro que sí, Y tú me dijiste: ¿y por qué?",
+    "en": "This morning you hunted your glasses, They were perched on the end of your nose. You set out two plates on the table, But who was going to eat? Nobody knows. You asked me if I loved you, As if it were the very first time. I said yes, of course, yes, I do, Then you looked at me and asked me: why?"
+  },
+  "pre": {
+    "fr": "Les heures s'en vont, les jours s'effacent, Les visages changent de place. On cherche un mot, on cherche un nom, On perd le fil de la conversation.",
+    "es": "Las horas se van, los días se borran, Los rostros cambian de lugar. Buscamos palabras, buscamos nombres, Perdemos el hilo al conversar.",
+    "en": "The hours slip, the days erase, The faces drift and change their place. We chase a word, we chase a name, We lose the thread of conversation."
+  },
+  "chorus": {
+    "fr": "Quand la mémoire s'en mêle, Qui de nous deux perd le fil ? Qui reconnaît qui ? Qui reconnaît quoi ? Quand la mémoire nous appelle, On cherche encore l'essentiel. Est-ce moi qui te recherche, Ou est-ce toi qui me cherches ?",
+    "es": "Cuando la memoria se enreda, ¿Quién de los dos pierde el hilo? ¿Quién reconoce a quién? ¿Quién reconoce qué? Cuando la memoria nos llama, Buscamos aún lo esencial. ¿Soy yo quien te está buscando, O eres tú quien me busca a mí?",
+    "en": "When memory meddles, Which of us has lost the thread? Who still knows who? Who still knows what? When memory calls us, We still search for what matters most. Am I the one who's searching for you, Or are you the one searching for me?"
+  },
+  "verse2": {
+    "fr": "Tu racontes encore notre rencontre, Mais tu changes un peu le décor. Moi, je connais déjà cette histoire, Mais je t'écoute comme avant. Les enfants sont devenus grands, Ils connaissent nos photographies. Ils nous racontent nos printemps, Ces petits bouts de notre vie.",
+    "es": "Cuentas de nuevo cómo nos conocimos, Y cada vez cambia el lugar. Yo ya me sé la historia entera, Pero te escucho como antes. Los hijos ya se hicieron grandes, Conocen nuestras fotografías. Nos cuentan nuestras primaveras, Pedacitos de nuestras vidas.",
+    "en": "You tell the story of how we met, But every time the place is new. I know that story, every part, Yet I listen as I always do. The children are all grown up now, They know our photographs by heart. They bring our springtime memories back, Little pieces of our lives."
+  },
+  "pre2": {
+    "fr": "Il y a des jours où tout s'embrouille, Où le présent perd son chemin. Un souvenir revient, puis s'écroule, Comme du sable entre les mains.",
+    "es": "Hay días en que todo se enreda, Y el presente se ha extraviado. Vuelve un recuerdo y se derrumba, Como arena entre las manos.",
+    "en": "Some days it all gets tangled up, The present loses track of time. A memory comes, then slips away, Like sand between your hands and mine."
+  },
+  "chorus2": {
+    "fr": "Quand la mémoire s'en mêle, Qui de nous deux perd le fil ? Qui reconnaît qui ? Qui reconnaît quoi ? Quand la mémoire nous appelle, On cherche encore l'essentiel. Est-ce moi qui te recherche, Ou est-ce toi qui me cherches ?",
+    "es": "Cuando la memoria se enreda, ¿Quién de los dos pierde el hilo? ¿Quién reconoce a quién? ¿Quién reconoce qué? Cuando la memoria nos llama, Buscamos aún lo esencial. ¿Soy yo quien te está buscando, O eres tú quien me busca a mí?",
+    "en": "When memory meddles, Which of us has lost the thread? Who still knows who? Who still knows what? When memory calls us, We still search for what matters most. Am I the one who's searching for you, Or are you the one searching for me?"
+  },
+  "bridge": {
+    "fr": "On a rangé nos souvenirs, Dans une brocante sans adresse. Il y a des rires qui veulent revenir, Des prénoms perdus dans la tendresse. Et si demain tu m'oubliais, Je viendrais encore te raconter, Qu'on a vécu, qu'on s'est aimés, Et qu'il nous reste à nous rencontrer.",
+    "es": "Guardamos nuestros recuerdos En un mercadillo sin dirección. Hay risas que quieren volver, Nombres perdidos en la ternura. Y si mañana me olvidaras, Vendría otra vez a contarte Que hemos vivido, que nos amamos, Y que aún nos queda encontrarnos.",
+    "en": "We packed our memories away In a flea market with no address. There's laughter wanting back to play, And names still wrapped in tenderness. And if tomorrow you forgot me, I'd come back just to tell you so: That we have lived, that we have loved, And we still have to meet, you know."
+  },
+  "final": {
+    "fr": "Quand la mémoire s'en mêle, Même le temps perd ses repères. Qui reconnaît qui ? Qui reconnaît quoi ? Et si nos souvenirs s'envolent, Si nos histoires perdent leurs mots, Il restera peut-être une épaule, Une main posée sur notre peau.",
+    "es": "Cuando la memoria se enreda, Hasta el tiempo pierde el norte. ¿Quién reconoce a quién? ¿Quién reconoce qué? Y si los recuerdos echan a volar, Si las historias pierden sus palabras, Quizá nos quede aún un hombro, Una mano posada en la piel.",
+    "en": "When memory meddles, Even time forgets its way. Who still knows who? Who still knows what? And if our memories fly away, If all our stories lose their names, Perhaps a shoulder will remain, A hand that still feels just the same."
+  },
+  "outro": {
+    "fr": "Tu sais… j'avais quelque chose à te dire. Ah oui ? Quoi donc ? Je ne sais plus… Ce n'est pas grave. On a le temps. Tu te souviens de notre anniversaire ? Lequel ? Celui où tout a commencé. Non… mais tu vas me raconter ? Oui… bien sûr. Le 19 décembre 1915.",
+    "es": "Sabes… tenía algo que decirte. ¿Ah, sí? ¿Qué cosa? Ya no me acuerdo… No pasa nada. Tenemos tiempo. ¿Te acuerdas de nuestro aniversario? ¿Cuál? Aquel en el que todo empezó. No… ¿pero me lo vas a contar? Sí… claro. El diecinueve de diciembre de mil novecientos quince.",
+    "en": "You know… I had something to tell you. Oh yes? What was it? I don't remember… Never mind. We've got time. Do you remember our anniversary? Which one? The one where it all began. No… but you'll tell me? Yes… of course. December nineteenth, nineteen fifteen."
+  }
+}
+;
+const LANG_MAP = { fr:"fr-FR", es:"es-ES", en:"en-GB" };
+let curLang = "fr";
+let curSpeed = 0.9;
+function setLang(l){
+  document.body.classList.remove("show-fr","show-es","show-en");
+  document.querySelectorAll(".langbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+  if (l==="all") { curLang="fr"; } else { document.body.classList.add("show-"+l); curLang=l; }
+}
+function setSpeed(v){
+  curSpeed = v;
+  document.querySelectorAll(".speedbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+}
+function playSec(id){
+  const txt = SECS[id][curLang];
+  if (!txt || !("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(txt);
+  u.lang = LANG_MAP[curLang];
+  u.rate = curSpeed;
+  window.speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>

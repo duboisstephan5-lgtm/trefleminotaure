@@ -1,0 +1,27 @@
+{
+  "id": "A COMPLETER",
+  "dossier": "Qui_etait_la_Bete",
+  "titre": {
+    "fr": "Qui était la Bête ?",
+    "es": "¿Pero quién es la Bestia?",
+    "en": "But Who Is the Beast?"
+  },
+  "soustitre": {
+    "es": "¿Pero quién es la Bestia?",
+    "en": "But Who Is the Beast?"
+  },
+  "style": "Folk-rock celtique · Récit",
+  "bpm": 136,
+  "duree": "6:05",
+  "config": "duo",
+  "album": "A COMPLETER",
+  "sensible": true,
+  "themes": [
+    "histoire",
+    "Bête du Gévaudan",
+    "injustice sociale",
+    "peur",
+    "pouvoir",
+    "mort d'enfants"
+  ]
+}

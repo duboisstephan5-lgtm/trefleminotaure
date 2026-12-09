@@ -1,0 +1,27 @@
+{
+  "id": "A COMPLETER",
+  "dossier": "Le_monde_que_nous_leur_laisserons",
+  "titre": {
+    "fr": "Le monde que nous leur laisserons",
+    "es": "El mundo que les dejaremos",
+    "en": "The World We’ll Leave Behind"
+  },
+  "soustitre": {
+    "es": "El mundo que les dejaremos",
+    "en": "The World We’ll Leave Behind"
+  },
+  "style": "Folk acoustique · Reggae roots · Duo et voix d'enfants",
+  "bpm": 68,
+  "duree": "4:54",
+  "config": "duo",
+  "album": "A COMPLETER",
+  "sensible": true,
+  "themes": [
+    "transmission",
+    "guerre",
+    "haine",
+    "racisme",
+    "tolérance",
+    "espoir"
+  ]
+}

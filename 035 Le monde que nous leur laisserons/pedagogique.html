@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Le monde que nous leur laisserons — Guide de prononciation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,500&family=Cinzel:wght@600&family=IM+Fell+English&family=Noto+Serif:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#b8962e; }
+  body { margin:0; background:#2a1f10; background-image: radial-gradient(circle at 50% 0%, #3a2a18, #120c16 80%); font-family:'Cormorant Garamond', serif; }
+  .page { max-width:1000px; margin:30px auto; background:#f5ecd7; border:3px solid #c4a97a; border-radius:10px; padding:30px clamp(14px,4vw,44px) 50px; }
+  header { text-align:center; margin-bottom:20px; }
+  header h1 { font-family:'IM Fell English', serif; color:#2a1f30; font-size:1.6rem; }
+  .meta { color:#6b5a6f; font-size:.9rem; }
+  .controls { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:18px 0 26px; }
+  button.langbtn, button.speedbtn { font-family:'Cinzel', serif; font-size:.75rem; padding:6px 12px; border-radius:6px; border:1px solid #a68aad; background:#fff8ea; cursor:pointer; }
+  button.langbtn.active, button.speedbtn.active { background:var(--gold); color:#fff; }
+  .sec-title { font-family:'Cinzel', serif; color:#1c2038; font-size:1.05rem; margin:26px 0 6px; border-top:1px solid #c4a97a; padding-top:14px; }
+  .tagrow { font-size:.75rem; font-style:italic; color:var(--gold); opacity:.85; margin:3px 0; }
+  .vn-note { font-size:.78rem; background:#fff3e0; border:1px dashed #b8962e; border-radius:6px; padding:8px 12px; margin:6px 0 12px; }
+  .opt-c-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-bottom:10px; }
+  .lc { padding:6px 10px; border-radius:4px; position:relative; }
+  .lc.fr { background:#e8f0fc; border:1px solid #aac4f0; }
+  .lc.es { background:#f5ead5; border:1px solid #d4b87a; }
+  .lc.en { background:#fce8ec; border:1px solid #f0aabc; }
+  .lyric-text { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:.97rem; color:#2a2a2a; }
+  .lyric-syllabic { font-family:'Cormorant Garamond', serif; font-weight:700; font-size:.80rem; margin-top:3px; color:#2a1f30; }
+  .lyric-syllabic .a { color:#c0392b; text-decoration:underline; text-decoration-color:#c0392b; }
+  .plb { margin-top:4px; font-family:'Cinzel', serif; font-size:.43rem; border:none; background:var(--gold); color:#fff; border-radius:50%; width:16px; height:16px; cursor:pointer; line-height:1; }
+  .lyric-ipa { font-family:"Noto Serif","Noto Sans",serif; font-size:.64rem; opacity:.56; margin-top:3px; color:#333; }
+  .lyric-ipa::before { content:"/ "; color:var(--gold); }
+  .lyric-ipa::after { content:" /"; color:var(--gold); }
+  .sound-hints { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin:4px 0 16px; }
+  .sh { font-size:.78rem; padding:8px 10px; border-radius:6px; background:#fff8ea; border:1px dashed #c4a97a; }
+  body.show-fr .lc.es, body.show-fr .lc.en { display:none; }
+  body.show-fr .opt-c-row { grid-template-columns:1fr; }
+  body.show-fr .sound-hints { grid-template-columns:1fr; }
+  body.show-fr .sh.es, body.show-fr .sh.en { display:none; }
+  body.show-es .lc.fr, body.show-es .lc.en { display:none; }
+  body.show-es .opt-c-row { grid-template-columns:1fr; }
+  body.show-es .sound-hints { grid-template-columns:1fr; }
+  body.show-es .sh.fr, body.show-es .sh.en { display:none; }
+  body.show-en .lc.fr, body.show-en .lc.es { display:none; }
+  body.show-en .opt-c-row { grid-template-columns:1fr; }
+  body.show-en .sound-hints { grid-template-columns:1fr; }
+  body.show-en .sh.fr, body.show-en .sh.es { display:none; }
+  footer { text-align:center; margin-top:34px; color:#6b5a6f; font-size:.85rem; border-top:1px solid #cbb8d0; padding-top:14px; }
+  .foreign-block { background:#eef3e6; border-style:solid; }
+  .instr-note { font-size:.9rem; font-style:italic; opacity:.5; margin:4px 0 12px; }
+</style>
+</head>
+<body class="show-fr">
+<div class="page">
+  <header>
+    <h1>Le monde que nous leur laisserons — Guide de prononciation</h1>
+    <div class="meta">Option C · Syllabique + IPA · FR / ES / EN — El mundo que les dejaremos · The World We’ll Leave Behind</div>
+  </header>
+
+  <div class="controls">
+    <button class="langbtn" onclick="setLang(this,'all')">Trilingue</button>
+    <button class="langbtn active" onclick="setLang(this,'fr')">🇫🇷 Français</button>
+    <button class="langbtn" onclick="setLang(this,'es')">🇪🇸 Español</button>
+    <button class="langbtn" onclick="setLang(this,'en')">🇬🇧 English</button>
+    <button class="speedbtn" onclick="setSpeed(this,0.7)">× 0.7</button>
+    <button class="speedbtn active" onclick="setSpeed(this,0.9)">× 0.9</button>
+    <button class="speedbtn" onclick="setSpeed(this,1.0)">× 1.0</button>
+  </div>
+
+<h3 class="sec-title">Intro / Intro / Intro</h3>
+<div class="instr-note">Instrumental — pas de paroles</div>
+<h3 class="sec-title">Couplet 1 / Estrofa 1 / Verse 1</h3>
+<div class="tagrow">[TRÈFLE PUIS MINOTAURE — intime, la guitare 2 entre doucement]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On a dressé des murs,</div>
+        <div class="lyric-syllabic">On a dres-sé des <span class="a">murs</span>,</div>
+        <button class="plb" data-t="On a dressé des murs," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃n a dʁɛsˈe de mˈyʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Levantamos muros</div>
+        <div class="lyric-syllabic">Le-van-<span class="a">ta</span>-mos <span class="a">mu</span>-ros</div>
+        <button class="plb" data-t="Levantamos muros" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">lˌeβantˈamos mˈuɾos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We built up walls so high</div>
+        <div class="lyric-syllabic">We built up walls so <span class="a">high</span></div>
+        <button class="plb" data-t="We built up walls so high" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː bˈɪlt ˌʌp wˈɔːlz sˌəʊ hˈaɪ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Là où l&#x27;on pouvait bâtir des ponts.</div>
+        <div class="lyric-syllabic">Là où l'on pou-vait bâ-tir des <span class="a">ponts</span>.</div>
+        <button class="plb" data-t="Là où l&#x27;on pouvait bâtir des ponts." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">lˈa u lɔ̃ puvˈɛ batˈiʁ de pˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Donde pudimos tender puentes</div>
+        <div class="lyric-syllabic"><span class="a">Don</span>-de pu-<span class="a">di</span>-mos ten-<span class="a">der</span> <span class="a">puen</span>-tes</div>
+        <button class="plb" data-t="Donde pudimos tender puentes" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">dˌonde puðˈimos tendˈeɾ pwˈɛntes</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Where we could have built a bridge instead</div>
+        <div class="lyric-syllabic">Where we could have built a bridge in-<span class="a">stead</span></div>
+        <button class="plb" data-t="Where we could have built a bridge instead" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌeə wiː kˌʊdɐv bˈɪlt ɐ bɹˈɪdʒ ɪnstˈɛd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On a laissé parler les armes,</div>
+        <div class="lyric-syllabic">On a lais-sé par-ler les <span class="a">armes</span>,</div>
+        <button class="plb" data-t="On a laissé parler les armes," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃n a lɛsˈe paʁlˈe le z ˈaʁm</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Dejamos hablar a las armas</div>
+        <div class="lyric-syllabic">De-<span class="a">ja</span>-mos ha-<span class="a">blar</span> a las <span class="a">ar</span>-mas</div>
+        <button class="plb" data-t="Dejamos hablar a las armas" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">dexˈamos aβlˈaɾ a las ˈaɾmas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We let the weapons do the talking</div>
+        <div class="lyric-syllabic">We let the <span class="a">weapons</span> do the <span class="a">talk</span>-ing</div>
+        <button class="plb" data-t="We let the weapons do the talking" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː lˈɛt ðə wˈɛpənz dˈuː ðə tˈɔːkɪŋ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Quand il fallait écouter les raisons.</div>
+        <div class="lyric-syllabic">Quand il fal-lait écou-ter les rai-<span class="a">sons</span>.</div>
+        <button class="plb" data-t="Quand il fallait écouter les raisons." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">kɑ̃t il falˈɛt ekutˈe le ʁɛzˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Cuando debimos escuchar la razón</div>
+        <div class="lyric-syllabic"><span class="a">Cuan</span>-do de-<span class="a">bi</span>-mos es-cu-<span class="a">char</span> la ra-<span class="a">zón</span></div>
+        <button class="plb" data-t="Cuando debimos escuchar la razón" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">kwˌando ðeβˈimos ˌeskutʃˈaɾ la raθˈon</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">When we should have heard what reason said</div>
+        <div class="lyric-syllabic">When we should have heard what <span class="a">reas</span>-on said</div>
+        <button class="plb" data-t="When we should have heard what reason said" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌɛn wiː ʃˌʊdəv hˈɜːd wɒt ɹˈiːzən sˈɛd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On a parfois perdu la mémoire,</div>
+        <div class="lyric-syllabic">On a par-fois per-du la mé-<span class="a">moire</span>,</div>
+        <button class="plb" data-t="On a parfois perdu la mémoire," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃n a paʁfwˈa pɛʁdˈy la memwˈaʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A veces perdimos la memoria</div>
+        <div class="lyric-syllabic">A <span class="a">ve</span>-ces per-<span class="a">di</span>-mos la me-<span class="a">mo</span>-ria</div>
+        <button class="plb" data-t="A veces perdimos la memoria" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a βˈeθes peɾðˈimos la memˈoɾja</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We let the memory slip away</div>
+        <div class="lyric-syllabic">We let the <span class="a">memory</span> slip <span class="a">away</span></div>
+        <button class="plb" data-t="We let the memory slip away" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː lˈɛt ðə mˈɛməɹi slˈɪp ɐwˈeɪ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">De ceux qui ont souffert avant nous.</div>
+        <div class="lyric-syllabic">De ceux qui ont souf-fert avant <span class="a">nous</span>.</div>
+        <button class="plb" data-t="De ceux qui ont souffert avant nous." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">də sø ki ɔ̃ sufˈɛʁ avˌɑ̃ nˈu</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">De quienes sufrieron tiempo atrás</div>
+        <div class="lyric-syllabic">De <span class="a">quie</span>-nes su-<span class="a">frie</span>-ron <span class="a">tiem</span>-po atrás</div>
+        <button class="plb" data-t="De quienes sufrieron tiempo atrás" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">de kjˌenes sˌufɾiˈeɾon tjˈempo atɾˈas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Of all the ones who suffered long before</div>
+        <div class="lyric-syllabic">Of all the ones who <span class="a">suffered</span> long be-<span class="a">fore</span></div>
+        <button class="plb" data-t="Of all the ones who suffered long before" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɒv ˈɔːl ðə wˈɒnz hˌuː sˈʌfəd lˈɒŋ bɪfˈɔː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et l&#x27;on recommence les mêmes histoires,</div>
+        <div class="lyric-syllabic">Et l'on re-com-mence les mêmes his-<span class="a">toires</span>,</div>
+        <button class="plb" data-t="Et l&#x27;on recommence les mêmes histoires," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e lɔ̃ ʁəkɔmˈɑ̃s le mˈɛmz istwˈaʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Y repetimos la misma historia</div>
+        <div class="lyric-syllabic">Y re-pe-<span class="a">ti</span>-mos la <span class="a">mis</span>-ma his-<span class="a">to</span>-ria</div>
+        <button class="plb" data-t="Y repetimos la misma historia" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i rˌepetˈimos la mˈisma istˈoɾja</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">And we keep telling the same old stories</div>
+        <div class="lyric-syllabic">And we keep <span class="a">telling</span> the same old <span class="a">stor</span>-ies</div>
+        <button class="plb" data-t="And we keep telling the same old stories" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">and wiː kˈiːp tˈɛlɪŋ ðə sˈeɪm ˈəʊld stˈɔːɹiz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Comme si rien ne nous avait rendu fous.</div>
+        <div class="lyric-syllabic">Comme si rien ne nous avait ren-du <span class="a">fous</span>.</div>
+        <button class="plb" data-t="Comme si rien ne nous avait rendu fous." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">kɔm sˈi ʁjˌɛ̃ nə nuz avˈɛ ʁɑ̃dˈy fˈu</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Como si nada pudiera cambiar</div>
+        <div class="lyric-syllabic"><span class="a">Co</span>-mo si <span class="a">na</span>-da pu-<span class="a">die</span>-ra cam-<span class="a">biar</span></div>
+        <button class="plb" data-t="Como si nada pudiera cambiar" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">kˌomo si nˈaða puðjˈeɾa kambjˈaɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">As if we&#x27;d never learned from war</div>
+        <div class="lyric-syllabic">As if we'd <span class="a">nev</span>-er <span class="a">learned</span> from war</div>
+        <button class="plb" data-t="As if we&#x27;d never learned from war" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">az ɪf wiːd nˈɛvə lˈɜːnd fɹɒm wˈɔː</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Murs », « armes », « mémoire » : <b>r</b> français [ʁ] au fond de la gorge ; « ponts » et « raisons » finissent sur la nasale [ɔ̃], sans prononcer le <b>n</b>.</div>
+<div class="sh es">🇪🇸 « Razón » : <b>r</b> initial roulé [r] et <b>z</b> = [θ] en Espagne, [s] en Amérique latine ; « historia » : le <b>h</b> est muet.</div>
+<div class="sh en">🇬🇧 « Talking » : the <b>l</b> is silent [ˈtɔːkɪŋ] ; « weapons » : <b>ea</b> sounds like [ɛ] ; « learned » is one syllable.</div>
+</div>
+<h3 class="sec-title">Interlude des enfants 1 / Interludio de los niños 1 / Children’s interlude 1</h3>
+<div class="tagrow">[ENFANTS — PARLÉ, les guitares s’adoucissent]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et si on n&#x27;y arrive pas ?</div>
+        <div class="lyric-syllabic">Et si on n'y ar-rive <span class="a">pas</span></div>
+        <button class="plb" data-t="Et si on n&#x27;y arrive pas ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e sˈi ɔ̃ ni aʁˈiv pˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Y si no lo logramos?</div>
+        <div class="lyric-syllabic">¿Y si no lo lo-<span class="a">gra</span>-mos?</div>
+        <button class="plb" data-t="¿Y si no lo logramos?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i si nˈo lo loɣɾˈamos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">What if we can&#x27;t make it right?</div>
+        <div class="lyric-syllabic">What if we can't make it <span class="a">right</span>?</div>
+        <button class="plb" data-t="What if we can&#x27;t make it right?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌɒt ɪf wiː kˈɑːnt mˌeɪk ɪt ɹˈaɪt</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et si le monde ne change pas ?</div>
+        <div class="lyric-syllabic">Et si le monde ne change <span class="a">pas</span></div>
+        <button class="plb" data-t="Et si le monde ne change pas ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e sˈi lə mˈɔ̃d nə ʃˈɑ̃ʒ pˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Y si el mundo no cambia jamás?</div>
+        <div class="lyric-syllabic">¿Y si el <span class="a">mun</span>-do no <span class="a">cam</span>-bia ja-<span class="a">más</span>?</div>
+        <button class="plb" data-t="¿Y si el mundo no cambia jamás?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i si el mˈundo nˈo kˈambja xamˈas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">What if the world never changes?</div>
+        <div class="lyric-syllabic">What if the world <span class="a">nev</span>-er <span class="a">changes</span>?</div>
+        <button class="plb" data-t="What if the world never changes?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌɒt ɪf ðə wˈɜːld nˈɛvə tʃˈeɪndʒɪz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Alors on recommence,</div>
+        <div class="lyric-syllabic">Alors on re-com-<span class="a">mence</span>,</div>
+        <button class="plb" data-t="Alors on recommence," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">alˌɔʁ ɔ̃ ʁəkɔmˈɑ̃s</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pues volvemos a empezar</div>
+        <div class="lyric-syllabic">Pues vol-<span class="a">ve</span>-mos a em-pe-<span class="a">zar</span></div>
+        <button class="plb" data-t="Pues volvemos a empezar" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pwˈes βolβˈemos a ˌempeθˈaɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Then we just start again</div>
+        <div class="lyric-syllabic">Then we just start a-<span class="a">gain</span></div>
+        <button class="plb" data-t="Then we just start again" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðˈɛn wiː dʒˈʌst stˈɑːt ɐɡˈɛn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Un petit peu, chaque fois.</div>
+        <div class="lyric-syllabic">Un pe-tit <span class="a">peu</span>, chaque <span class="a">fois</span>.</div>
+        <button class="plb" data-t="Un petit peu, chaque fois." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">œ̃ pətˈi pø ʃak fwˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Un poquito, una vez más</div>
+        <div class="lyric-syllabic">Un po-<span class="a">qui</span>-to, <span class="a">u</span>-na vez más</div>
+        <button class="plb" data-t="Un poquito, una vez más" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˈum pokˈito ˈuna βˈeθ mˈas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">A little bit, every time</div>
+        <div class="lyric-syllabic">A <span class="a">little</span> bit, <span class="a">every</span> time</div>
+        <button class="plb" data-t="A little bit, every time" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɐ lˈɪtəl bˈɪt ˈɛvɹɪ tˈaɪm</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « N'y arrive » : enchaîner sans pause [ni aʁiv] ; « fois » : <b>oi</b> se dit [wa].</div>
+<div class="sh es">🇪🇸 « Jamás » : la <b>j</b> est une jota raclée [x] ; « poquito » : <b>qu</b> = [k], le <b>u</b> ne se prononce pas.</div>
+<div class="sh en">🇬🇧 « Right » : <b>gh</b> is silent [raɪt] ; « changes » : soft <b>ch</b> and <b>g</b> [ˈtʃeɪndʒɪz].</div>
+</div>
+<h3 class="sec-title">Refrain 1 / Estribillo 1 / Chorus 1</h3>
+<div class="tagrow">[DUO — harmonies douces, deux guitares]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Le monde que nous leur laisserons</div>
+        <div class="lyric-syllabic">Le monde que nous leur lais-se-<span class="a">rons</span></div>
+        <button class="plb" data-t="Le monde que nous leur laisserons" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">lə mˈɔ̃d kə nu lœʁ lɛsʁˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">El mundo que les dejaremos</div>
+        <div class="lyric-syllabic">El <span class="a">mun</span>-do que les de-ja-<span class="a">re</span>-mos</div>
+        <button class="plb" data-t="El mundo que les dejaremos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">el mˈundo ke les ðˌexaɾˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">The world we&#x27;ll leave behind for them</div>
+        <div class="lyric-syllabic">The world we'll leave be-<span class="a">hind</span> for them</div>
+        <button class="plb" data-t="The world we&#x27;ll leave behind for them" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðə wˈɜːld wiːl lˈiːv bɪhˈaɪnd fɔː ðˌɛm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Ne se construira pas tout seul.</div>
+        <div class="lyric-syllabic">Ne se construi-ra pas tout <span class="a">seul</span>.</div>
+        <button class="plb" data-t="Ne se construira pas tout seul." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">nə sə kɔ̃stʁyiʁˈa pa tu sˈœl</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">No se va a construir solo</div>
+        <div class="lyric-syllabic">No se va a cons-<span class="a">truir</span> <span class="a">so</span>-lo</div>
+        <button class="plb" data-t="No se va a construir solo" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈo se βˈa a kˌonstɾuˈiɾ sˈolo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Won&#x27;t build itself alone</div>
+        <div class="lyric-syllabic">Won't build it-<span class="a">self</span> <span class="a">alone</span></div>
+        <button class="plb" data-t="Won&#x27;t build itself alone" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wəʊnt bˈɪld ɪtsˈɛlf ɐlˈəʊn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Il faudra plus que des discours,</div>
+        <div class="lyric-syllabic">Il fau-dra plus que des dis-<span class="a">cours</span>,</div>
+        <button class="plb" data-t="Il faudra plus que des discours," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">il fodʁˈa ply kə de diskˈuʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Hará falta más que discursos</div>
+        <div class="lyric-syllabic">Ha-<span class="a">rá</span> <span class="a">fal</span>-ta más que dis-<span class="a">cur</span>-sos</div>
+        <button class="plb" data-t="Hará falta más que discursos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">aɾˈa fˈalta mˈas ke ðiskˈuɾsos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">It&#x27;s gonna take more than speeches</div>
+        <div class="lyric-syllabic">It's <span class="a">gonna</span> take more than <span class="a">speeches</span></div>
+        <button class="plb" data-t="It&#x27;s gonna take more than speeches" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪts ɡˌənə tˈeɪk mˈɔː ðɐn spˈiːtʃɪz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Plus que des promesses et des mots.</div>
+        <div class="lyric-syllabic">Plus que des pro-messes et des <span class="a">mots</span>.</div>
+        <button class="plb" data-t="Plus que des promesses et des mots." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ply kə de pʁomˈɛsz e de mˈo</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Más que promesas y palabras</div>
+        <div class="lyric-syllabic">Más que pro-<span class="a">me</span>-sas y pa-<span class="a">la</span>-bras</div>
+        <button class="plb" data-t="Más que promesas y palabras" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">mˈas ke pɾomˈesas i palˈaβɾas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">More than promises we&#x27;ve known</div>
+        <div class="lyric-syllabic">More than <span class="a">prom</span>-ises we've known</div>
+        <button class="plb" data-t="More than promises we&#x27;ve known" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">mˈɔː ðɐn pɹˈɒmɪsɪz wiːv nˈəʊn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais si chacun tend une main,</div>
+        <div class="lyric-syllabic">Mais si cha-cun tend une <span class="a">main</span>,</div>
+        <button class="plb" data-t="Mais si chacun tend une main," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛ sˈi ʃakˈœ̃ tˈɑ̃t yn mˈɛ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero si cada cual tiende una mano</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro si <span class="a">ca</span>-da cual <span class="a">tien</span>-de <span class="a">u</span>-na mano</div>
+        <button class="plb" data-t="Pero si cada cual tiende una mano" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo si kˈaða kwˈal tjˈɛnde ˈuna mˈano</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But if we each reach out a hand</div>
+        <div class="lyric-syllabic">But if we each reach out a <span class="a">hand</span></div>
+        <button class="plb" data-t="But if we each reach out a hand" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt ɪf wiː ˈiːtʃ ɹˈiːtʃ ˈaʊt ɐ hˈand</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Si l&#x27;on apprend à se comprendre,</div>
+        <div class="lyric-syllabic">Si l'on ap-prend à se com-<span class="a">prendre</span>,</div>
+        <button class="plb" data-t="Si l&#x27;on apprend à se comprendre," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">sˈi lɔ̃n apʁˈɑ̃t a sə kɔ̃pʁˈɑ̃dʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Si aprendemos a entendernos</div>
+        <div class="lyric-syllabic">Si apren-<span class="a">de</span>-mos a en-ten-<span class="a">der</span>-nos</div>
+        <button class="plb" data-t="Si aprendemos a entendernos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">si ˌapɾendˈemos a ˌentendˈeɾnos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">If we learn to understand</div>
+        <div class="lyric-syllabic">If we learn to un-der-<span class="a">stand</span></div>
+        <button class="plb" data-t="If we learn to understand" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪf wiː lˈɜːn tʊ ˌʌndəstˈand</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Nos enfants auront moins froid</div>
+        <div class="lyric-syllabic">Nos en-fants au-ront moins <span class="a">froid</span></div>
+        <button class="plb" data-t="Nos enfants auront moins froid" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">noz ɑ̃fˈɑ̃z oʁˈɔ̃ mwˈɛ̃ fʁwˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Nuestros hijos tendrán menos frío</div>
+        <div class="lyric-syllabic"><span class="a">Nues</span>-tros <span class="a">hi</span>-jos ten-<span class="a">drán</span> <span class="a">me</span>-nos <span class="a">frí</span>-o</div>
+        <button class="plb" data-t="Nuestros hijos tendrán menos frío" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nwˌestɾos ˈixos tendɾˈan mˈenos fɾˈio</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Our children won&#x27;t be cold</div>
+        <div class="lyric-syllabic">Our <span class="a">chil</span>-dren won't be cold</div>
+        <button class="plb" data-t="Our children won&#x27;t be cold" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ˌaʊə tʃˈɪldɹən wəʊnt biː kˈəʊld</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Dans le monde qu&#x27;ils devront prendre.</div>
+        <div class="lyric-syllabic">Dans le monde qu'ils de-vront <span class="a">prendre</span>.</div>
+        <button class="plb" data-t="Dans le monde qu&#x27;ils devront prendre." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">dɑ̃ lə mˈɔ̃d kil dəvʁˈɔ̃ pʁˈɑ̃dʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">En el mundo que les dejemos</div>
+        <div class="lyric-syllabic">En el <span class="a">mun</span>-do que les de-<span class="a">je</span>-mos</div>
+        <button class="plb" data-t="En el mundo que les dejemos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">en el mˈundo ke les ðexˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">In the world they&#x27;ll soon call home</div>
+        <div class="lyric-syllabic">In the world they'll soon call <span class="a">home</span></div>
+        <button class="plb" data-t="In the world they&#x27;ll soon call home" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪnðə wˈɜːld ðeɪl sˈuːn kˈɔːl hˈəʊm</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Construira » : <b>ui</b> = [ɥi], glisser vite ; « enfants » : deux nasales identiques [ɑ̃fɑ̃].</div>
+<div class="sh es">🇪🇸 « Construir » : <b>ui</b> forme une diphtongue [wi] ; « frío » : deux syllabes, <b>frí</b>-o.</div>
+<div class="sh en">🇬🇧 « Build » : the <b>u</b> is silent [bɪld] ; « understand » : stress on the last syllable, under-<b>stand</b>.</div>
+</div>
+<h3 class="sec-title">Couplet 2 / Estrofa 2 / Verse 2</h3>
+<div class="tagrow">[MINOTAURE PUIS TRÈFLE — arpèges et notes graves]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On apprend parfois à avoir peur,</div>
+        <div class="lyric-syllabic">On ap-prend par-fois à avoir <span class="a">peur</span>,</div>
+        <button class="plb" data-t="On apprend parfois à avoir peur," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃n apʁˈɑ̃ paʁfwˈaz a avwˈaʁ pˈœʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A veces aprendemos a temer</div>
+        <div class="lyric-syllabic">A <span class="a">ve</span>-ces apren-<span class="a">de</span>-mos a te-<span class="a">mer</span></div>
+        <button class="plb" data-t="A veces aprendemos a temer" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a βˈeθes ˌapɾendˈemos a temˈeɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Sometimes we learn to be afraid</div>
+        <div class="lyric-syllabic"><span class="a">Some</span>-times we learn to be a-<span class="a">fraid</span></div>
+        <button class="plb" data-t="Sometimes we learn to be afraid" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">sˈʌmtaɪmz wiː lˈɜːn təbi ɐfɹˈeɪd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">De celui qui ne nous ressemble pas.</div>
+        <div class="lyric-syllabic">De ce-lui qui ne nous res-semble <span class="a">pas</span>.</div>
+        <button class="plb" data-t="De celui qui ne nous ressemble pas." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">də səlyˈi ki nə nu ʁəsˈɑ̃bl pˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Al que no se nos parece</div>
+        <div class="lyric-syllabic">Al que no se nos pa-<span class="a">re</span>-ce</div>
+        <button class="plb" data-t="Al que no se nos parece" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">al ke nˈo se nos paɾˈeθe</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Of the ones who don&#x27;t look like we do</div>
+        <div class="lyric-syllabic">Of the ones who don't look like we <span class="a">do</span></div>
+        <button class="plb" data-t="Of the ones who don&#x27;t look like we do" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɒvðə wˈɒnz hˌuː dˈəʊnt lˈʊk lˈaɪk wiː dˈuː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On juge une couleur, une origine,</div>
+        <div class="lyric-syllabic">On juge une cou-<span class="a">leur</span>, une ori-<span class="a">gine</span>,</div>
+        <button class="plb" data-t="On juge une couleur, une origine," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃ ʒˈyʒ yn kulˈœʁ yn oʁiʒˈin</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Juzgamos un color, un origen</div>
+        <div class="lyric-syllabic">Juz-<span class="a">ga</span>-mos un co-<span class="a">lor</span>, un o-<span class="a">ri</span>-gen</div>
+        <button class="plb" data-t="Juzgamos un color, un origen" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">xuθɣˈamos ˈun kolˈoɾ ˈun oɾˈixen</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We judge a color or a homeland</div>
+        <div class="lyric-syllabic">We judge a <span class="a">col</span>-or or a <span class="a">home</span>-land</div>
+        <button class="plb" data-t="We judge a color or a homeland" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː dʒˈʌdʒ ɐ kˈʌlə ɔːɹ ɐ hˈəʊmlənd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Sans connaître le cœur qui bat là-bas.</div>
+        <div class="lyric-syllabic">Sans connaître le cœur qui bat là-<span class="a">bas</span>.</div>
+        <button class="plb" data-t="Sans connaître le cœur qui bat là-bas." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">sɑ̃ kɔnˈɛtʁ lə kˈœʁ ki bˈa lˈabˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Sin ver el corazón que hay detrás</div>
+        <div class="lyric-syllabic">Sin ver el co-ra-<span class="a">zón</span> que hay de-<span class="a">trás</span></div>
+        <button class="plb" data-t="Sin ver el corazón que hay detrás" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">sim bˈeɾ el kˌoɾaθˈon ke ˈaɪ ðetɾˈas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Never seeing the heart inside</div>
+        <div class="lyric-syllabic"><span class="a">Nev</span>-er <span class="a">see</span>-ing the heart <span class="a">in</span>-side</div>
+        <button class="plb" data-t="Never seeing the heart inside" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">nˈɛvə sˈiːɪŋ ðə hˈɑːt ɪnsˈaɪd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais les différences ne sont pas des frontières,</div>
+        <div class="lyric-syllabic">Mais les dif-fé-rences ne sont pas des fron-<span class="a">tières</span>,</div>
+        <button class="plb" data-t="Mais les différences ne sont pas des frontières," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛ le difeʁˈɑ̃s nə sɔ̃ pa de fʁɔ̃tjˈɛʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero las diferencias no son fronteras</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro las di-fe-<span class="a">ren</span>-cias no son fron-<span class="a">te</span>-ras</div>
+        <button class="plb" data-t="Pero las diferencias no son fronteras" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo las ðˌifeɾˈɛnθjas nˈo sˈom fɾontˈeɾas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But differences aren&#x27;t borders</div>
+        <div class="lyric-syllabic">But <span class="a">dif</span>-fer-ences aren't <span class="a">bor</span>-ders</div>
+        <button class="plb" data-t="But differences aren&#x27;t borders" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt dˈɪfɹənsɪz ˌɑːnt bˈɔːdəz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Elles peuvent devenir des chemins.</div>
+        <div class="lyric-syllabic">Elles peuvent de-ve-nir des che-<span class="a">mins</span>.</div>
+        <button class="plb" data-t="Elles peuvent devenir des chemins." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɛl pˈøv dəvnˈiʁ de ʃəmˈɛ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pueden volverse caminos</div>
+        <div class="lyric-syllabic"><span class="a">Pue</span>-den vol-<span class="a">ver</span>-se ca-<span class="a">mi</span>-nos</div>
+        <button class="plb" data-t="Pueden volverse caminos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pwˈeðem bolβˈeɾse kamˈinos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">They can open up a road</div>
+        <div class="lyric-syllabic">They can <span class="a">open</span> up a road</div>
+        <button class="plb" data-t="They can open up a road" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðeɪ kan ˈəʊpən ˌʌp ɐ ɹˈəʊd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Il suffit parfois d&#x27;ouvrir une porte,</div>
+        <div class="lyric-syllabic">Il suf-fit par-fois d'ou-vrir une <span class="a">porte</span>,</div>
+        <button class="plb" data-t="Il suffit parfois d&#x27;ouvrir une porte," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">il syfˈi paʁfwˈa duvʁˈiʁ yn pˈɔʁt</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Basta a veces con abrir una puerta</div>
+        <div class="lyric-syllabic"><span class="a">Bas</span>-ta a <span class="a">ve</span>-ces con abrir <span class="a">u</span>-na <span class="a">puer</span>-ta</div>
+        <button class="plb" data-t="Basta a veces con abrir una puerta" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">bˈasta a βˈeθes kon aβɾˈiɾ ˈuna pwˈeɾta</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Sometimes you only need to open a door</div>
+        <div class="lyric-syllabic"><span class="a">Some</span>-times y-ou <span class="a">only</span> need to <span class="a">open</span> a door</div>
+        <button class="plb" data-t="Sometimes you only need to open a door" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">sˈʌmtaɪmz juː ˈəʊnli nˈiːd tʊ ˈəʊpən ɐ dˈɔː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et de découvrir qu&#x27;on se ressemble bien.</div>
+        <div class="lyric-syllabic">Et de dé-cou-vrir qu'on se res-semble <span class="a">bien</span>.</div>
+        <button class="plb" data-t="Et de découvrir qu&#x27;on se ressemble bien." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e də dekuvʁˈiʁ kɔ̃ sə ʁəsˈɑ̃bl bjˈɛ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Para ver cuánto nos parecemos</div>
+        <div class="lyric-syllabic"><span class="a">Pa</span>-ra ver <span class="a">cuán</span>-to nos pa-re-<span class="a">ce</span>-mos</div>
+        <button class="plb" data-t="Para ver cuánto nos parecemos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌaɾa βˈeɾ kwˈanto nos pˌaɾeθˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">To find we&#x27;re more alike than we were told</div>
+        <div class="lyric-syllabic">To find we're more a-<span class="a">like</span> than we were told</div>
+        <button class="plb" data-t="To find we&#x27;re more alike than we were told" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">tə fˈaɪnd wiə mˈɔːɹ ɐlˈaɪk ðɐn wiː wɜː tˈəʊld</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Cœur » : <b>œ</b> ouvert, lèvres arrondies [kœʁ] ; « ressemble » : <b>ss</b> = [s].</div>
+<div class="sh es">🇪🇸 « Origen » : <b>g</b> devant <b>e</b> = jota [x] ; « fronteras » : <b>r</b> simple battu [ɾ].</div>
+<div class="sh en">🇬🇧 « Afraid » : <b>ai</b> = [eɪ] ; « heart » : the <b>r</b> is silent in British English [hɑːt].</div>
+</div>
+<h3 class="sec-title">Interlude des enfants 2 / Interludio de los niños 2 / Children’s interlude 2</h3>
+<div class="tagrow">[ENFANTS — PARLÉ, accompagnement léger]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Pourquoi certains ont peur des autres ?</div>
+        <div class="lyric-syllabic">Pour-quoi cer-tains ont peur des <span class="a">autres</span></div>
+        <button class="plb" data-t="Pourquoi certains ont peur des autres ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">puʁkwˌa sɛʁtˈɛ̃z ˈɔ̃ pˈœʁ de z ˈotʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Por qué algunos temen a los otros?</div>
+        <div class="lyric-syllabic">¿Por qué al-<span class="a">gu</span>-nos <span class="a">te</span>-men a los <span class="a">o</span>-tros?</div>
+        <button class="plb" data-t="¿Por qué algunos temen a los otros?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">poɾ kˈe alɣˈunos tˈemen a los ˈotɾos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Why are some people scared of others?</div>
+        <div class="lyric-syllabic">Why are some <span class="a">people</span> scared of <span class="a">oth</span>-ers?</div>
+        <button class="plb" data-t="Why are some people scared of others?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌaɪ ɑː sˌʌm pˈiːpəl skˈeəd ɒv ˈʌðəz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Pourquoi se faire autant de mal ?</div>
+        <div class="lyric-syllabic">Pour-quoi se faire au-tant de <span class="a">mal</span></div>
+        <button class="plb" data-t="Pourquoi se faire autant de mal ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">puʁkwˌa sə fˈɛʁ otˌɑ̃ də mˈal</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Por qué nos hacemos tanto mal?</div>
+        <div class="lyric-syllabic">¿Por qué nos ha-<span class="a">ce</span>-mos <span class="a">tan</span>-to mal?</div>
+        <button class="plb" data-t="¿Por qué nos hacemos tanto mal?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">poɾ kˈe nos aθˈemos tˈanto mˈal</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Why do we hurt each other so?</div>
+        <div class="lyric-syllabic">Why do we hurt each <span class="a">oth</span>-er so?</div>
+        <button class="plb" data-t="Why do we hurt each other so?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌaɪ dˈuː wiː hˈɜːt ˈiːtʃ ˈʌðə sˈəʊ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Peut-être qu&#x27;ils n&#x27;ont pas appris</div>
+        <div class="lyric-syllabic">Peut-être qu'ils n'ont pas ap-<span class="a">pris</span></div>
+        <button class="plb" data-t="Peut-être qu&#x27;ils n&#x27;ont pas appris" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">pˈøtˈɛtʁ kil nɔ̃ paz apʁˈi</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Quizás nadie les enseñó</div>
+        <div class="lyric-syllabic">Qui-<span class="a">zás</span> <span class="a">na</span>-die les en-se-<span class="a">ñó</span></div>
+        <button class="plb" data-t="Quizás nadie les enseñó" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">kiθˈas nˈaðje les ˌenseɲˈo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Maybe nobody ever taught them</div>
+        <div class="lyric-syllabic"><span class="a">Maybe</span> <span class="a">nobody</span> <span class="a">ever</span> taught them</div>
+        <button class="plb" data-t="Maybe nobody ever taught them" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">mˈeɪbiː nˈəʊbɒdi ˈɛvə tˈɔːt ðˌɛm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Qu&#x27;on peut être différents et égaux.</div>
+        <div class="lyric-syllabic">Qu'on peut être dif-fé-rents et <span class="a">égaux</span>.</div>
+        <button class="plb" data-t="Qu&#x27;on peut être différents et égaux." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">kɔ̃ pˈøt ˈɛtʁ difeʁˈɑ̃z e eɡˈo</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Que podemos ser distintos e iguales</div>
+        <div class="lyric-syllabic">Que po-<span class="a">de</span>-mos ser dis-<span class="a">tin</span>-tos e i-<span class="a">gua</span>-les</div>
+        <button class="plb" data-t="Que podemos ser distintos e iguales" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ke poðˈemos sˈer ðistˈintos e iɣwˈales</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We can be different and equal, you know</div>
+        <div class="lyric-syllabic">We can be <span class="a">dif</span>-fer-ent and <span class="a">equal</span>, y-ou know</div>
+        <button class="plb" data-t="We can be different and equal, you know" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː kan biː dˈɪfɹənt and ˈiːkwəl juː nˈəʊ</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Autres » : finir sur le groupe <b>tr</b> [otʁ] ; « égaux » : <b>aux</b> = [o].</div>
+<div class="sh es">🇪🇸 « Enseñó » : la <b>ñ</b> se prononce comme « gn » dans « agneau » [ɲ].</div>
+<div class="sh en">🇬🇧 « Others » : voiced <b>th</b> [ð], tongue between the teeth ; « equal » [ˈiːkwəl].</div>
+</div>
+<h3 class="sec-title">Refrain 2 / Estribillo 2 / Chorus 2</h3>
+<div class="tagrow">[DUO — les deux guitares dialoguent]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Le monde que nous leur laisserons</div>
+        <div class="lyric-syllabic">Le monde que nous leur lais-se-<span class="a">rons</span></div>
+        <button class="plb" data-t="Le monde que nous leur laisserons" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">lə mˈɔ̃d kə nu lœʁ lɛsʁˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">El mundo que les dejaremos</div>
+        <div class="lyric-syllabic">El <span class="a">mun</span>-do que les de-ja-<span class="a">re</span>-mos</div>
+        <button class="plb" data-t="El mundo que les dejaremos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">el mˈundo ke les ðˌexaɾˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">The world we&#x27;ll leave behind for them</div>
+        <div class="lyric-syllabic">The world we'll leave be-<span class="a">hind</span> for them</div>
+        <button class="plb" data-t="The world we&#x27;ll leave behind for them" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðə wˈɜːld wiːl lˈiːv bɪhˈaɪnd fɔː ðˌɛm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Ne se construira pas tout seul.</div>
+        <div class="lyric-syllabic">Ne se construi-ra pas tout <span class="a">seul</span>.</div>
+        <button class="plb" data-t="Ne se construira pas tout seul." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">nə sə kɔ̃stʁyiʁˈa pa tu sˈœl</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">No se va a construir solo</div>
+        <div class="lyric-syllabic">No se va a cons-<span class="a">truir</span> <span class="a">so</span>-lo</div>
+        <button class="plb" data-t="No se va a construir solo" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈo se βˈa a kˌonstɾuˈiɾ sˈolo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Won&#x27;t build itself alone</div>
+        <div class="lyric-syllabic">Won't build it-<span class="a">self</span> <span class="a">alone</span></div>
+        <button class="plb" data-t="Won&#x27;t build itself alone" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wəʊnt bˈɪld ɪtsˈɛlf ɐlˈəʊn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Il faudra plus que des discours,</div>
+        <div class="lyric-syllabic">Il fau-dra plus que des dis-<span class="a">cours</span>,</div>
+        <button class="plb" data-t="Il faudra plus que des discours," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">il fodʁˈa ply kə de diskˈuʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Hará falta más que discursos</div>
+        <div class="lyric-syllabic">Ha-<span class="a">rá</span> <span class="a">fal</span>-ta más que dis-<span class="a">cur</span>-sos</div>
+        <button class="plb" data-t="Hará falta más que discursos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">aɾˈa fˈalta mˈas ke ðiskˈuɾsos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">It&#x27;s gonna take more than speeches</div>
+        <div class="lyric-syllabic">It's <span class="a">gonna</span> take more than <span class="a">speeches</span></div>
+        <button class="plb" data-t="It&#x27;s gonna take more than speeches" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪts ɡˌənə tˈeɪk mˈɔː ðɐn spˈiːtʃɪz</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Plus que des promesses et des mots.</div>
+        <div class="lyric-syllabic">Plus que des pro-messes et des <span class="a">mots</span>.</div>
+        <button class="plb" data-t="Plus que des promesses et des mots." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ply kə de pʁomˈɛsz e de mˈo</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Más que promesas y palabras</div>
+        <div class="lyric-syllabic">Más que pro-<span class="a">me</span>-sas y pa-<span class="a">la</span>-bras</div>
+        <button class="plb" data-t="Más que promesas y palabras" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">mˈas ke pɾomˈesas i palˈaβɾas</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">More than promises we&#x27;ve known</div>
+        <div class="lyric-syllabic">More than <span class="a">prom</span>-ises we've known</div>
+        <button class="plb" data-t="More than promises we&#x27;ve known" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">mˈɔː ðɐn pɹˈɒmɪsɪz wiːv nˈəʊn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais si chacun tend une main,</div>
+        <div class="lyric-syllabic">Mais si cha-cun tend une <span class="a">main</span>,</div>
+        <button class="plb" data-t="Mais si chacun tend une main," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛ sˈi ʃakˈœ̃ tˈɑ̃t yn mˈɛ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero si cada cual tiende una mano</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro si <span class="a">ca</span>-da cual <span class="a">tien</span>-de <span class="a">u</span>-na mano</div>
+        <button class="plb" data-t="Pero si cada cual tiende una mano" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo si kˈaða kwˈal tjˈɛnde ˈuna mˈano</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But if we each reach out a hand</div>
+        <div class="lyric-syllabic">But if we each reach out a <span class="a">hand</span></div>
+        <button class="plb" data-t="But if we each reach out a hand" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt ɪf wiː ˈiːtʃ ɹˈiːtʃ ˈaʊt ɐ hˈand</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Si l&#x27;on apprend à se comprendre,</div>
+        <div class="lyric-syllabic">Si l'on ap-prend à se com-<span class="a">prendre</span>,</div>
+        <button class="plb" data-t="Si l&#x27;on apprend à se comprendre," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">sˈi lɔ̃n apʁˈɑ̃t a sə kɔ̃pʁˈɑ̃dʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Si aprendemos a entendernos</div>
+        <div class="lyric-syllabic">Si apren-<span class="a">de</span>-mos a en-ten-<span class="a">der</span>-nos</div>
+        <button class="plb" data-t="Si aprendemos a entendernos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">si ˌapɾendˈemos a ˌentendˈeɾnos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">If we learn to understand</div>
+        <div class="lyric-syllabic">If we learn to un-der-<span class="a">stand</span></div>
+        <button class="plb" data-t="If we learn to understand" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪf wiː lˈɜːn tʊ ˌʌndəstˈand</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Nos enfants auront moins froid</div>
+        <div class="lyric-syllabic">Nos en-fants au-ront moins <span class="a">froid</span></div>
+        <button class="plb" data-t="Nos enfants auront moins froid" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">noz ɑ̃fˈɑ̃z oʁˈɔ̃ mwˈɛ̃ fʁwˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Nuestros hijos tendrán menos frío</div>
+        <div class="lyric-syllabic"><span class="a">Nues</span>-tros <span class="a">hi</span>-jos ten-<span class="a">drán</span> <span class="a">me</span>-nos <span class="a">frí</span>-o</div>
+        <button class="plb" data-t="Nuestros hijos tendrán menos frío" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nwˌestɾos ˈixos tendɾˈan mˈenos fɾˈio</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Our children won&#x27;t be cold</div>
+        <div class="lyric-syllabic">Our <span class="a">chil</span>-dren won't be cold</div>
+        <button class="plb" data-t="Our children won&#x27;t be cold" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ˌaʊə tʃˈɪldɹən wəʊnt biː kˈəʊld</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Dans le monde qu&#x27;ils devront prendre.</div>
+        <div class="lyric-syllabic">Dans le monde qu'ils de-vront <span class="a">prendre</span>.</div>
+        <button class="plb" data-t="Dans le monde qu&#x27;ils devront prendre." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">dɑ̃ lə mˈɔ̃d kil dəvʁˈɔ̃ pʁˈɑ̃dʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">En el mundo que les dejemos</div>
+        <div class="lyric-syllabic">En el <span class="a">mun</span>-do que les de-<span class="a">je</span>-mos</div>
+        <button class="plb" data-t="En el mundo que les dejemos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">en el mˈundo ke les ðexˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">In the world they&#x27;ll soon call home</div>
+        <div class="lyric-syllabic">In the world they'll soon call <span class="a">home</span></div>
+        <button class="plb" data-t="In the world they&#x27;ll soon call home" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪnðə wˈɜːld ðeɪl sˈuːn kˈɔːl hˈəʊm</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Discours » : <b>ou</b> = [u] ; « promesses » : le premier <b>e</b> est ouvert [pʁɔmɛs].</div>
+<div class="sh es">🇪🇸 « Palabras » : le <b>b</b> entre voyelles s'adoucit [β] ; « dejemos » : <b>j</b> = [x].</div>
+<div class="sh en">🇬🇧 « Speeches » : long <b>ee</b> [ˈspiːtʃɪz] ; « cold » and « home » share the glide [əʊ].</div>
+</div>
+<h3 class="sec-title">Couplet 3 / Estrofa 3 / Verse 3</h3>
+<div class="tagrow">[ARRANGEMENT PLUS AÉRÉ — sans montée dramatique]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On ne peut pas arrêter les guerres,</div>
+        <div class="lyric-syllabic">On ne peut pas ar-rê-ter les <span class="a">guerres</span>,</div>
+        <button class="plb" data-t="On ne peut pas arrêter les guerres," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃ nə pˈø paz aʁɛtˈe le ɡˈɛʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">No podemos parar las guerras</div>
+        <div class="lyric-syllabic">No po-<span class="a">de</span>-mos pa-<span class="a">rar</span> las <span class="a">gue</span>-rras</div>
+        <button class="plb" data-t="No podemos parar las guerras" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈo poðˈemos paɾˈaɾ las ɣˈeras</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We can&#x27;t stop every war</div>
+        <div class="lyric-syllabic">We can't stop <span class="a">every</span> war</div>
+        <button class="plb" data-t="We can&#x27;t stop every war" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː kˈɑːnt stˈɒp ˈɛvɹɪ wˈɔː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Ni commander à ceux qui ont le pouvoir.</div>
+        <div class="lyric-syllabic">Ni com-man-der à ceux qui ont le pou-<span class="a">voir</span>.</div>
+        <button class="plb" data-t="Ni commander à ceux qui ont le pouvoir." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ni kɔmɑ̃dˈe a sø ki ɔ̃ lə puvwˈaʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Ni mandar a los que tienen el poder</div>
+        <div class="lyric-syllabic">Ni man-<span class="a">dar</span> a los que <span class="a">tie</span>-nen el po-<span class="a">der</span></div>
+        <button class="plb" data-t="Ni mandar a los que tienen el poder" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈi mandˈaɾ a los ke tjˈenen el poðˈeɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Or command the ones in power</div>
+        <div class="lyric-syllabic">Or com-<span class="a">mand</span> the ones in <span class="a">power</span></div>
+        <button class="plb" data-t="Or command the ones in power" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɔː kəmˈand ðə wˈɒnz ɪn pˈaʊə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">On ne peut pas réparer la Terre</div>
+        <div class="lyric-syllabic">On ne peut pas ré-pa-rer la <span class="a">Terre</span></div>
+        <button class="plb" data-t="On ne peut pas réparer la Terre" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɔ̃ nə pˈø pa ʁepaʁˈe la tˈɛʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">No podemos sanar la Tierra</div>
+        <div class="lyric-syllabic">No po-<span class="a">de</span>-mos sa-<span class="a">nar</span> la <span class="a">Tie</span>-rra</div>
+        <button class="plb" data-t="No podemos sanar la Tierra" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈo poðˈemos sanˈaɾ la tjˈera</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We can&#x27;t heal the Earth</div>
+        <div class="lyric-syllabic">We can't heal the <span class="a">Earth</span></div>
+        <button class="plb" data-t="We can&#x27;t heal the Earth" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː kˈɑːnt hˈiːl ðɪ ˈɜːθ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">En un seul jour, en un seul soir.</div>
+        <div class="lyric-syllabic">En un seul <span class="a">jour</span>, en un seul <span class="a">soir</span>.</div>
+        <button class="plb" data-t="En un seul jour, en un seul soir." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɑ̃n œ̃ sˈœl ʒˈuʁ ɑ̃n œ̃ sˈœl swˈaʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">En un solo día, en un atardecer</div>
+        <div class="lyric-syllabic">En un <span class="a">so</span>-lo <span class="a">dí</span>-a, en un atar-de-<span class="a">cer</span></div>
+        <button class="plb" data-t="En un solo día, en un atardecer" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">en ˈun sˈolo ðˈia en ˈun ˌataɾðeθˈeɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">In a single day, a single hour</div>
+        <div class="lyric-syllabic">In a <span class="a">single</span> day, a <span class="a">single</span> hour</div>
+        <button class="plb" data-t="In a single day, a single hour" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪn ɐ sˈɪŋɡəl dˈeɪ ɐ sˈɪŋɡəl ˈaʊə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais on peut apprendre à nos enfants</div>
+        <div class="lyric-syllabic">Mais on peut ap-prendre à nos en-<span class="a">fants</span></div>
+        <button class="plb" data-t="Mais on peut apprendre à nos enfants" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛz ɔ̃ pˈøt apʁˈɑ̃dʁ a noz ɑ̃fˈɑ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero podemos enseñar a nuestros hijos</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro po-<span class="a">de</span>-mos en-se-<span class="a">ñar</span> a <span class="a">nues</span>-tros <span class="a">hi</span>-jos</div>
+        <button class="plb" data-t="Pero podemos enseñar a nuestros hijos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo poðˈemos ˌenseɲˈaɾ a nwˌestɾos ˈixos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But we can teach our children</div>
+        <div class="lyric-syllabic">But we can teach our <span class="a">chil</span>-dren</div>
+        <button class="plb" data-t="But we can teach our children" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt wiː kan tˈiːtʃ ˌaʊə tʃˈɪldɹən</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">À ne pas répondre à la haine par la haine.</div>
+        <div class="lyric-syllabic">À ne pas ré-pondre à la haine par la <span class="a">haine</span>.</div>
+        <button class="plb" data-t="À ne pas répondre à la haine par la haine." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">a nə pa ʁepˈɔ̃dʁ a la ˈɛn paʁ la ˈɛn</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A no responder al odio con más odio</div>
+        <div class="lyric-syllabic">A no res-pon-<span class="a">der</span> al <span class="a">o</span>-dio con más <span class="a">o</span>-dio</div>
+        <button class="plb" data-t="A no responder al odio con más odio" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a nˈo rˌespondˈeɾ al ˈoðjo kon mˈas ˈoðjo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Not to answer hate with hate</div>
+        <div class="lyric-syllabic">Not to <span class="a">an</span>-swer hate with hate</div>
+        <button class="plb" data-t="Not to answer hate with hate" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">nˌɒt tʊ ˈansə hˈeɪt wɪð hˈeɪt</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">À respecter la vie, à prendre le temps,</div>
+        <div class="lyric-syllabic">À res-pec-ter la <span class="a">vie</span>, à prendre le <span class="a">temps</span>,</div>
+        <button class="plb" data-t="À respecter la vie, à prendre le temps," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">a ʁɛspɛktˈe la vˈi a pʁˈɑ̃dʁ lə tˈɑ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A respetar la vida, a tomarse su tiempo</div>
+        <div class="lyric-syllabic">A res-pe-<span class="a">tar</span> la <span class="a">vi</span>-da, a to-<span class="a">mar</span>-se su <span class="a">tiem</span>-po</div>
+        <button class="plb" data-t="A respetar la vida, a tomarse su tiempo" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a rˌespetˈaɾ la βˈiða a tomˈaɾse su tjˈempo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">To cherish life, to take their time</div>
+        <div class="lyric-syllabic">To <span class="a">cher</span>-ish life, to take their time</div>
+        <button class="plb" data-t="To cherish life, to take their time" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">tə tʃˈɛɹɪʃ lˈaɪf tə tˈeɪk ðeə tˈaɪm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">À ne pas faire aux autres ce qui nous peine.</div>
+        <div class="lyric-syllabic">À ne pas faire aux autres ce qui nous <span class="a">peine</span>.</div>
+        <button class="plb" data-t="À ne pas faire aux autres ce qui nous peine." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">a nə pa fˈɛʁ oz otʁ sə ki nu pˈɛn</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A no herir al otro, a ser su apoyo</div>
+        <div class="lyric-syllabic">A no he-<span class="a">rir</span> al <span class="a">o</span>-tro, a ser su <span class="a">apo</span>-yo</div>
+        <button class="plb" data-t="A no herir al otro, a ser su apoyo" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a nˈo eɾˈiɾ al ˈotɾo a sˈer su apˈoʝo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">To lend a hand and not to wait</div>
+        <div class="lyric-syllabic">To lend a hand and not to <span class="a">wait</span></div>
+        <button class="plb" data-t="To lend a hand and not to wait" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">tə lˈɛnd ɐ hˈand and nˌɒt tə wˈeɪt</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">La Terre ne nous appartient pas,</div>
+        <div class="lyric-syllabic">La Terre ne nous ap-par-tient <span class="a">pas</span>,</div>
+        <button class="plb" data-t="La Terre ne nous appartient pas," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">la tˈɛʁ nə nuz apaʁtjˈɛ̃ pˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">La Tierra no nos pertenece</div>
+        <div class="lyric-syllabic">La <span class="a">Tie</span>-rra no nos per-te-<span class="a">ne</span>-ce</div>
+        <button class="plb" data-t="La Tierra no nos pertenece" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">la tjˈera nˈo nos pˌeɾtenˈeθe</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">The Earth was never ours to own</div>
+        <div class="lyric-syllabic">The Earth was <span class="a">nev</span>-er ours to own</div>
+        <button class="plb" data-t="The Earth was never ours to own" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðɪ ˈɜːθ wɒz nˈɛvəɹ aʊəz tʊ ˈəʊn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Elle nous accueille pour un instant.</div>
+        <div class="lyric-syllabic">Elle nous ac-cueille pour un ins-<span class="a">tant</span>.</div>
+        <button class="plb" data-t="Elle nous accueille pour un instant." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɛl nuz akˈœj puʁ œ̃n ɛ̃stˈɑ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Nos recibe solo un instante</div>
+        <div class="lyric-syllabic">Nos re-<span class="a">ci</span>-be <span class="a">so</span>-lo un ins-<span class="a">tan</span>-te</div>
+        <button class="plb" data-t="Nos recibe solo un instante" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nos reθˈiβe sˈolo ˈun instˈante</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">She only holds us for a while</div>
+        <div class="lyric-syllabic">She <span class="a">only</span> holds <span class="a">us</span> for a while</div>
+        <button class="plb" data-t="She only holds us for a while" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ʃiː ˈəʊnli hˈəʊldz ˌʌs fəɹə wˈaɪl</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et derrière chacun de nos pas,</div>
+        <div class="lyric-syllabic">Et der-rière cha-cun de nos <span class="a">pas</span>,</div>
+        <button class="plb" data-t="Et derrière chacun de nos pas," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e dɛʁjˈɛʁ ʃakˈœ̃ də no pˈa</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Y tras cada paso que damos</div>
+        <div class="lyric-syllabic">Y tras <span class="a">ca</span>-da <span class="a">pa</span>-so que <span class="a">da</span>-mos</div>
+        <button class="plb" data-t="Y tras cada paso que damos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i tɾas kˈaða pˈaso ke ðˈamos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">And behind every step we take</div>
+        <div class="lyric-syllabic">And be-<span class="a">hind</span> <span class="a">every</span> step we take</div>
+        <button class="plb" data-t="And behind every step we take" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">and bɪhˌaɪnd ˈɛvɹɪ stˈɛp wiː tˈeɪk</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Il y a déjà ceux qui viendront après.</div>
+        <div class="lyric-syllabic">Il y a dé-jà ceux qui vien-dront <span class="a">après</span>.</div>
+        <button class="plb" data-t="Il y a déjà ceux qui viendront après." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">il i a deʒˈa sø ki vjɛ̃dʁˈɔ̃t apʁˈɛ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Vendrán quienes sigan nuestros pasos</div>
+        <div class="lyric-syllabic">Ven-<span class="a">drán</span> <span class="a">quie</span>-nes <span class="a">si</span>-gan <span class="a">nues</span>-tros <span class="a">pa</span>-sos</div>
+        <button class="plb" data-t="Vendrán quienes sigan nuestros pasos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">bendɾˈan kjˌenes sˈiɣan nwˌestɾos pˈasos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Come those who&#x27;ll walk the road ahead</div>
+        <div class="lyric-syllabic">Come those who'll walk the road a-<span class="a">head</span></div>
+        <button class="plb" data-t="Come those who&#x27;ll walk the road ahead" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">kˈʌm ðəʊz hˌuːəl wˈɔːk ðə ɹˈəʊd ɐhˈɛd</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Un peu de sagesse,</div>
+        <div class="lyric-syllabic">Un peu de sa-<span class="a">gesse</span>,</div>
+        <button class="plb" data-t="Un peu de sagesse," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">œ̃ pø də saʒˈɛs</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Un poco de sabiduría</div>
+        <div class="lyric-syllabic">Un <span class="a">po</span>-co de sa-bi-du-<span class="a">rí</span>-a</div>
+        <button class="plb" data-t="Un poco de sabiduría" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˈum pˈoko ðe sˌaβiðuɾˈia</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">A little wisdom</div>
+        <div class="lyric-syllabic">A <span class="a">little</span> <span class="a">wis</span>-dom</div>
+        <button class="plb" data-t="A little wisdom" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɐ lˈɪtəl wˈɪzdəm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Un peu de conscience,</div>
+        <div class="lyric-syllabic">Un peu de <span class="a">conscience</span>,</div>
+        <button class="plb" data-t="Un peu de conscience," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">œ̃ pø də kɔ̃sjˈɑ̃s</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Un poco de conciencia</div>
+        <div class="lyric-syllabic">Un <span class="a">po</span>-co de con-<span class="a">cien</span>-cia</div>
+        <button class="plb" data-t="Un poco de conciencia" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˈum pˈoko ðe konθjˈɛnθja</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">A little care</div>
+        <div class="lyric-syllabic">A <span class="a">little</span> care</div>
+        <button class="plb" data-t="A little care" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɐ lˈɪtəl kˈeə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et peut-être un peu plus d&#x27;espérance.</div>
+        <div class="lyric-syllabic">Et peut-être un peu plus d'es-pé-<span class="a">rance</span>.</div>
+        <button class="plb" data-t="Et peut-être un peu plus d&#x27;espérance." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e pˈøtˈɛtʁ œ̃ pø ply dɛspeʁˈɑ̃s</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Y quizás un poco más de esperanza</div>
+        <div class="lyric-syllabic">Y qui-<span class="a">zás</span> un <span class="a">po</span>-co más de es-pe-<span class="a">ran</span>-za</div>
+        <button class="plb" data-t="Y quizás un poco más de esperanza" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i kiθˈas ˈum pˈoko mˈas ðe ˌespeɾˈanθa</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">And maybe a little more hope to share</div>
+        <div class="lyric-syllabic">And <span class="a">maybe</span> a <span class="a">little</span> more hope to share</div>
+        <button class="plb" data-t="And maybe a little more hope to share" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">and mˈeɪbiː ɐ lˈɪtəl mˈɔː hˈəʊp tə ʃˈeə</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Guerres » : <b>gu</b> = [ɡ], le <b>u</b> est muet ; « la haine » : <b>h</b> aspiré, pas d'élision ni de liaison.</div>
+<div class="sh es">🇪🇸 « Guerras », « Tierra » : <b>rr</b> fortement roulé [r] ; « sabiduría » : accent écrit sur <b>rí</b>, ri-a en deux syllabes.</div>
+<div class="sh en">🇬🇧 « Earth » : voiceless <b>th</b> [ɜːθ] ; « hour » : the <b>h</b> is silent [aʊə].</div>
+</div>
+<h3 class="sec-title">Interlude des enfants 3 / Interludio de los niños 3 / Children’s interlude 3</h3>
+<div class="tagrow">[ENFANTS — PARLÉ, guitare 1 seule puis retour de la guitare 2]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et si on essayait ensemble ?</div>
+        <div class="lyric-syllabic">Et si on es-sayait en-<span class="a">semble</span></div>
+        <button class="plb" data-t="Et si on essayait ensemble ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e sˈi ɔ̃n esɛjˈɛt ɑ̃sˈɑ̃bl</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Y si lo intentamos juntos?</div>
+        <div class="lyric-syllabic">¿Y si lo in-ten-<span class="a">ta</span>-mos <span class="a">jun</span>-tos?</div>
+        <button class="plb" data-t="¿Y si lo intentamos juntos?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i si lo ˌintentˈamos xˈuntos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">What if we tried it together?</div>
+        <div class="lyric-syllabic">What if we tried it to-<span class="a">geth</span>-er?</div>
+        <button class="plb" data-t="What if we tried it together?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˌɒt ɪf wiː tɹˈaɪd ɪt təɡˈɛðə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Même si c&#x27;est petit ?</div>
+        <div class="lyric-syllabic">Même si c'est pe-<span class="a">tit</span></div>
+        <button class="plb" data-t="Même si c&#x27;est petit ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mˈɛm sˈi sɛ pətˈi</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Aunque sea pequeño?</div>
+        <div class="lyric-syllabic">¿<span class="a">Aun</span>-que sea pe-<span class="a">que</span>-ño?</div>
+        <button class="plb" data-t="¿Aunque sea pequeño?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˌaʊnke sˈea pekˈeɲo</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Even if it&#x27;s small?</div>
+        <div class="lyric-syllabic"><span class="a">Even</span> if it's small?</div>
+        <button class="plb" data-t="Even if it&#x27;s small?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ˈiːvən ɪf ɪts smˈɔːl</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Une pierre… puis une autre…</div>
+        <div class="lyric-syllabic">Une <span class="a">pierre</span>… puis une <span class="a">autre</span>…</div>
+        <button class="plb" data-t="Une pierre… puis une autre…" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">yn pjˈɛʁ pyˈiz yn ˈotʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Una piedra… y otra…</div>
+        <div class="lyric-syllabic"><span class="a">U</span>-na <span class="a">pie</span>-dra… y <span class="a">o</span>-tra…</div>
+        <button class="plb" data-t="Una piedra… y otra…" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˈuna pjˈeðɾa i ˈotɾa</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">One stone… then another…</div>
+        <div class="lyric-syllabic">One stone… then an-<span class="a">oth</span>-er…</div>
+        <button class="plb" data-t="One stone… then another…" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wˈɒn stˈəʊn ðˈɛn ɐnˈʌðə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Et après, ça fait un chemin.</div>
+        <div class="lyric-syllabic">Et <span class="a">après</span>, ça fait un che-<span class="a">min</span>.</div>
+        <button class="plb" data-t="Et après, ça fait un chemin." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">e apʁˌɛ sa fˈɛt œ̃ ʃəmˈɛ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Y después, ya es un camino</div>
+        <div class="lyric-syllabic">Y des-<span class="a">pués</span>, ya es un <span class="a">ca</span>-mino</div>
+        <button class="plb" data-t="Y después, ya es un camino" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">i ðespwˈes ʝˈa ˈes ˈun kamˈino</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">And soon there&#x27;s a path for all</div>
+        <div class="lyric-syllabic">And soon there's a path for <span class="a">all</span></div>
+        <button class="plb" data-t="And soon there&#x27;s a path for all" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">and sˈuːn ðeəz ɐ pˈaθ fɔːɹ ˈɔːl</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Ensemble » : deux nasales [ɑ̃sɑ̃bl] ; « pierre » : <b>ie</b> = [jɛ].</div>
+<div class="sh es">🇪🇸 « Piedra » : <b>ie</b> = [je], <b>d</b> douce ; « camino » : accent sur <b>mi</b>.</div>
+<div class="sh en">🇬🇧 « Together » : voiced <b>th</b> [ð], stress on <b>ge</b> ; « path » : voiceless <b>th</b> [pɑːθ].</div>
+</div>
+<h3 class="sec-title">Refrain final / Estribillo final / Final chorus</h3>
+<div class="tagrow">[DUO — doux et retenu]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Nous ne verrons peut-être jamais</div>
+        <div class="lyric-syllabic">Nous ne ver-rons peut-être ja-<span class="a">mais</span></div>
+        <button class="plb" data-t="Nous ne verrons peut-être jamais" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">nu nə vɛʁˈɔ̃ pˈøtˈɛtʁ ʒamˈɛ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Quizás nunca lleguemos a ver</div>
+        <div class="lyric-syllabic">Qui-<span class="a">zás</span> <span class="a">nun</span>-ca lle-<span class="a">gue</span>-mos a ver</div>
+        <button class="plb" data-t="Quizás nunca lleguemos a ver" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">kiθˈas nˈunka ʎeɣˈemos a βˈeɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">We may never get to see</div>
+        <div class="lyric-syllabic">We may <span class="a">nev</span>-er get to see</div>
+        <button class="plb" data-t="We may never get to see" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">wiː mˈeɪ nˈɛvə ɡɛt tə sˈiː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Le monde dont nous avons rêvé.</div>
+        <div class="lyric-syllabic">Le monde dont nous avons rê-<span class="a">vé</span>.</div>
+        <button class="plb" data-t="Le monde dont nous avons rêvé." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">lə mˈɔ̃d dɔ̃ nuz avˈɔ̃ ʁɛvˈe</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">El mundo que siempre soñamos</div>
+        <div class="lyric-syllabic">El <span class="a">mun</span>-do que <span class="a">siem</span>-pre so-<span class="a">ña</span>-mos</div>
+        <button class="plb" data-t="El mundo que siempre soñamos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">el mˈundo ke sjˈempɾe soɲˈamos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">The world we&#x27;ve dreamed of all along</div>
+        <div class="lyric-syllabic">The world we've dreamed of all <span class="a">along</span></div>
+        <button class="plb" data-t="The world we&#x27;ve dreamed of all along" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðə wˈɜːld wiːv dɹˈiːmd ɒv ˈɔːl ɐlˈɒŋ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais nous pouvons le commencer,</div>
+        <div class="lyric-syllabic">Mais nous pou-vons le com-men-<span class="a">cer</span>,</div>
+        <button class="plb" data-t="Mais nous pouvons le commencer," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛ nu puvˈɔ̃ lə kɔmɑ̃sˈe</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero hoy podemos empezar</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro hoy po-<span class="a">de</span>-mos em-pe-<span class="a">zar</span></div>
+        <button class="plb" data-t="Pero hoy podemos empezar" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo ˈoɪ poðˈemos ˌempeθˈaɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But we can start to build it now</div>
+        <div class="lyric-syllabic">But we can start to build it <span class="a">now</span></div>
+        <button class="plb" data-t="But we can start to build it now" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt wiː kan stˈɑːt tə bˈɪld ɪt nˈaʊ</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Pour ceux qui viendront après.</div>
+        <div class="lyric-syllabic">Pour ceux qui vien-dront <span class="a">après</span>.</div>
+        <button class="plb" data-t="Pour ceux qui viendront après." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">puʁ sø ki vjɛ̃dʁˈɔ̃t apʁˈɛ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">A construirlo para los que vendrán</div>
+        <div class="lyric-syllabic">A cons-<span class="a">truir</span>-lo <span class="a">pa</span>-ra los que ven-<span class="a">drán</span></div>
+        <button class="plb" data-t="A construirlo para los que vendrán" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">a kˌonstɾuˈiɾlo pˌaɾa los ke βendɾˈan</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">For the ones who&#x27;ll carry on</div>
+        <div class="lyric-syllabic">For the ones who'll <span class="a">carry</span> on</div>
+        <button class="plb" data-t="For the ones who&#x27;ll carry on" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">fəðə wˈɒnz hˌuːəl kˈaɹi ˈɒn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Le monde que nous leur laisserons,</div>
+        <div class="lyric-syllabic">Le monde que nous leur lais-se-<span class="a">rons</span>,</div>
+        <button class="plb" data-t="Le monde que nous leur laisserons," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">lə mˈɔ̃d kə nu lœʁ lɛsʁˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">El mundo que les dejaremos</div>
+        <div class="lyric-syllabic">El <span class="a">mun</span>-do que les de-ja-<span class="a">re</span>-mos</div>
+        <button class="plb" data-t="El mundo que les dejaremos" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">el mˈundo ke les ðˌexaɾˈemos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">The world we&#x27;ll leave behind for them</div>
+        <div class="lyric-syllabic">The world we'll leave be-<span class="a">hind</span> for them</div>
+        <button class="plb" data-t="The world we&#x27;ll leave behind for them" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ðə wˈɜːld wiːl lˈiːv bɪhˈaɪnd fɔː ðˌɛm</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">C&#x27;est aujourd&#x27;hui qu&#x27;il prend racine.</div>
+        <div class="lyric-syllabic">C'est au-jour-d'hui qu'il prend ra-<span class="a">cine</span>.</div>
+        <button class="plb" data-t="C&#x27;est aujourd&#x27;hui qu&#x27;il prend racine." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">sɛt oʒuʁdyˈi kil pʁˈɑ̃ ʁasˈin</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Hoy empieza a echar raíz</div>
+        <div class="lyric-syllabic">Hoy em-<span class="a">pie</span>-za a e-<span class="a">char</span> ra-<span class="a">íz</span></div>
+        <button class="plb" data-t="Hoy empieza a echar raíz" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">ˈoɪ empjˈeθa a etʃˈaɾ raˈiθ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Is taking root right here</div>
+        <div class="lyric-syllabic">Is <span class="a">tak</span>-ing root right here</div>
+        <button class="plb" data-t="Is taking root right here" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪz tˈeɪkɪŋ ɹˈuːt ɹˈaɪt hˈiə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Dans nos gestes et nos attentions,</div>
+        <div class="lyric-syllabic">Dans nos gestes et nos at-ten-<span class="a">tions</span>,</div>
+        <button class="plb" data-t="Dans nos gestes et nos attentions," onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">dɑ̃ no ʒˈɛstz e noz atɑ̃sjˈɔ̃</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">En nuestros gestos y cuidados</div>
+        <div class="lyric-syllabic">En <span class="a">nues</span>-tros <span class="a">ges</span>-tos y cui-<span class="a">da</span>-dos</div>
+        <button class="plb" data-t="En nuestros gestos y cuidados" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">en nwˌestɾos xˈestos i kwiðˈaðos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">In the little things we do</div>
+        <div class="lyric-syllabic">In the <span class="a">little</span> things we do</div>
+        <button class="plb" data-t="In the little things we do" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪnðə lˈɪtəl θˈɪŋz wiː dˈuː</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Dans chaque main que l&#x27;on devine.</div>
+        <div class="lyric-syllabic">Dans chaque main que l'on de-<span class="a">vine</span>.</div>
+        <button class="plb" data-t="Dans chaque main que l&#x27;on devine." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">dɑ̃ ʃak mˈɛ̃ kə lɔ̃ dəvˈin</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">En cada mano tendida aquí</div>
+        <div class="lyric-syllabic">En <span class="a">ca</span>-da mano ten-<span class="a">di</span>-da aquí</div>
+        <button class="plb" data-t="En cada mano tendida aquí" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">en kˈaða mˈano tendˈiða akˈi</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">In every hand that&#x27;s drawing near</div>
+        <div class="lyric-syllabic">In <span class="a">every</span> hand that's <span class="a">draw</span>-ing near</div>
+        <button class="plb" data-t="In every hand that&#x27;s drawing near" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">ɪn ˈɛvɹɪ hˈand ðats dɹˈɔːɪŋ nˈiə</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Attentions » : <b>t</b> devant <b>-ion</b> se dit [s] [atɑ̃sjɔ̃] ; « racine » [ʁasin].</div>
+<div class="sh es">🇪🇸 « Soñamos » : <b>ñ</b> = [ɲ] ; « raíz » : deux syllabes ra-<b>íz</b>, <b>z</b> = [θ] ou [s].</div>
+<div class="sh en">🇬🇧 « Dreamed » is one syllable [driːmd] ; « near » [nɪə], no final <b>r</b> sound.</div>
+</div>
+<h3 class="sec-title">Outro / Outro / Outro</h3>
+<div class="tagrow">[PARLÉ — guitare 1 seule, la dernière note résonne]</div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Minotaure…</div>
+        <div class="lyric-syllabic">Mi-no-<span class="a">taure</span>…</div>
+        <button class="plb" data-t="Minotaure…" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">minotˈɔʁ</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Minotaure…</div>
+        <div class="lyric-syllabic">Mi-no-<span class="a">tau</span>-re…</div>
+        <button class="plb" data-t="Minotaure…" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">mˌinotˈaʊɾe</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Minotaure…</div>
+        <div class="lyric-syllabic"><span class="a">Minotaure</span>…</div>
+        <button class="plb" data-t="Minotaure…" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">mˈɪnətˌɔːɹə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Tu crois qu&#x27;on va y arriver ?</div>
+        <div class="lyric-syllabic">Tu crois qu'on va y ar-ri-<span class="a">ver</span></div>
+        <button class="plb" data-t="Tu crois qu&#x27;on va y arriver ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ty kʁwˈa kɔ̃ vˈa i aʁivˈe</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Crees que lo vamos a lograr?</div>
+        <div class="lyric-syllabic">¿Crees que lo <span class="a">va</span>-mos a lo-<span class="a">grar</span>?</div>
+        <button class="plb" data-t="¿Crees que lo vamos a lograr?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">kɾˈees ke lo βˈamos a loɣɾˈaɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Do you think we&#x27;ll make it?</div>
+        <div class="lyric-syllabic">Do y-ou think we'll make <span class="a">it</span>?</div>
+        <button class="plb" data-t="Do you think we&#x27;ll make it?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">dˈuː juː θˈɪŋk wiːl mˈeɪk ɪt</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Je ne sais pas, petit.</div>
+        <div class="lyric-syllabic">Je ne sais <span class="a">pas</span>, pe-<span class="a">tit</span>.</div>
+        <button class="plb" data-t="Je ne sais pas, petit." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ʒə nə sˈɛ pa pətˈi</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">No lo sé, pequeña.</div>
+        <div class="lyric-syllabic">No lo sé, pe-<span class="a">que</span>-ña.</div>
+        <button class="plb" data-t="No lo sé, pequeña." onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">nˈo lo sˈe pekˈeɲa</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">I don&#x27;t know, little one.</div>
+        <div class="lyric-syllabic">I don't know, <span class="a">little</span> one.</div>
+        <button class="plb" data-t="I don&#x27;t know, little one." onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">aɪ dˈəʊnt nˈəʊ lˈɪtəl wˌɒn</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Mais on peut commencer.</div>
+        <div class="lyric-syllabic">Mais on peut com-men-<span class="a">cer</span>.</div>
+        <button class="plb" data-t="Mais on peut commencer." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">mɛz ɔ̃ pˈø kɔmɑ̃sˈe</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Pero podemos empezar.</div>
+        <div class="lyric-syllabic"><span class="a">Pe</span>-ro po-<span class="a">de</span>-mos em-pe-<span class="a">zar</span>.</div>
+        <button class="plb" data-t="Pero podemos empezar." onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">pˌeɾo poðˈemos ˌempeθˈaɾ</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">But we can start.</div>
+        <div class="lyric-syllabic">But we can <span class="a">start</span>.</div>
+        <button class="plb" data-t="But we can start." onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">bˌʌt wiː kan stˈɑːt</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Ensemble ?</div>
+        <div class="lyric-syllabic">En-<span class="a">semble</span></div>
+        <button class="plb" data-t="Ensemble ?" onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɑ̃sˈɑ̃bl</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">¿Juntos?</div>
+        <div class="lyric-syllabic">¿<span class="a">Jun</span>-tos?</div>
+        <button class="plb" data-t="¿Juntos?" onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">xˈuntos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Together?</div>
+        <div class="lyric-syllabic">To-<span class="a">geth</span>-er?</div>
+        <button class="plb" data-t="Together?" onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">təɡˈɛðə</div>
+      </div></div>
+<div class="opt-c-row">
+      <div class="lc fr">
+        <div class="lyric-text">Ensemble.</div>
+        <div class="lyric-syllabic">En-<span class="a">semble</span>.</div>
+        <button class="plb" data-t="Ensemble." onclick="speakLine(this,this.dataset.t,'fr')">▶</button>
+        <div class="lyric-ipa">ɑ̃sˈɑ̃bl</div>
+      </div>
+      <div class="lc es">
+        <div class="lyric-text">Juntos.</div>
+        <div class="lyric-syllabic"><span class="a">Jun</span>-tos.</div>
+        <button class="plb" data-t="Juntos." onclick="speakLine(this,this.dataset.t,'es')">▶</button>
+        <div class="lyric-ipa">xˈuntos</div>
+      </div>
+      <div class="lc en">
+        <div class="lyric-text">Together.</div>
+        <div class="lyric-syllabic">To-<span class="a">geth</span>-er.</div>
+        <button class="plb" data-t="Together." onclick="speakLine(this,this.dataset.t,'en')">▶</button>
+        <div class="lyric-ipa">təɡˈɛðə</div>
+      </div></div>
+<div class="sound-hints">
+<div class="sh fr">🇫🇷 « Minotaure » : <b>au</b> = [o] ; « arriver » : deux <b>r</b> [ʁ] bien posés.</div>
+<div class="sh es">🇪🇸 « Pequeña » : <b>ñ</b> = [ɲ] ; « juntos » : <b>j</b> = jota [x].</div>
+<div class="sh en">🇬🇧 « Little one » : the <b>t</b> is often softened [ˈlɪtl wʌn] ; « together » : stress on <b>ge</b>.</div>
+</div>
+
+  <footer>www.trefleminotaure.com · © 2026 Trèfle &amp; Minotaure</footer>
+</div>
+
+<script>
+const LANG_MAP = { fr:"fr-FR", es:"es-ES", en:"en-GB" };
+let curSpeed = 0.9;
+function setLang(btn, l){
+  document.body.classList.remove("show-fr","show-es","show-en");
+  document.querySelectorAll(".langbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  if (l!=="all") document.body.classList.add("show-"+l);
+}
+function setSpeed(btn, v){
+  curSpeed = v;
+  document.querySelectorAll(".speedbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+}
+function speakLine(btn, text, lang){
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = LANG_MAP[lang];
+  u.rate = curSpeed;
+  window.speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>

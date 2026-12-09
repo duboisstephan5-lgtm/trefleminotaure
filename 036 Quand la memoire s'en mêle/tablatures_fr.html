@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Quand la mémoire s&#x27;en mêle — Tablatures | tréfle.minotaure</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root { --gold:#b8962e; --parchment:#f5ecd7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background: radial-gradient(ellipse at center, #1c2038 0%, #10121c 70%, #08090f 100%); font-family:"Cormorant Garamond", serif; color:#2a1f10; padding:24px 12px 60px; }
+  .page { max-width:900px; margin:0 auto; background:var(--parchment); border:2px solid #4a5a8f; border-radius:10px; box-shadow:0 0 40px rgba(0,0,0,.6); padding:28px clamp(14px,4vw,44px); }
+  header { text-align:center; border-bottom:1px solid #4a5a8f; padding-bottom:16px; margin-bottom:18px; }
+  header h1 { font-family:"Cinzel", serif; font-size:1.4rem; margin:0 0 4px; }
+  .meta { font-size:.82rem; color:var(--gold); text-transform:uppercase; letter-spacing:.06em; }
+  .disclaimer { font-size:.78rem; opacity:.75; font-style:italic; text-align:center; margin:14px 0 20px; max-width:640px; margin-left:auto; margin-right:auto; }
+  .controls { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin:18px 0 26px; }
+  button.instbtn, button.lvlbtn { font-family:"Cinzel", serif; font-size:.78rem; padding:7px 16px; border-radius:6px; border:1px solid #4a5a8f; background:#fff8ea; cursor:pointer; }
+  button.instbtn.active, button.lvlbtn.active { background:var(--gold); color:#fff; }
+  .sec-row { display:none; margin-bottom:18px; border-top:1px solid #c3cbe0; padding-top:10px; }
+  h4 { font-family:"Cinzel", serif; font-size:.95rem; margin:0 0 8px; color:#1c2038; }
+  .bar-ref { font-size:.72rem; color:var(--gold); font-weight:normal; margin-left:8px; }
+  pre.tab { font-family:"Courier New", monospace; font-size:.85rem; background:#efe2bf; border:1px solid #d8c79a; border-radius:6px; padding:10px 14px; overflow-x:auto; white-space:pre; margin:6px 0; max-width:100%; }
+  p.advice { font-size:.85rem; margin:4px 0 0; word-wrap:break-word; }
+  p.chord-center { font-size:.95rem; margin:6px 0 2px; }
+  body.pro .advice { display:none; }
+  footer { text-align:center; margin-top:30px; color:#3d4a70; font-size:.82rem; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .tips-block { background:#efe2bf; border:1px solid #d8c79a; border-radius:8px; padding:14px 18px; margin:22px 0; font-size:.85rem; }
+  .tips-block h4 { margin-top:0; }
+  body.pro .tips-block { display:none; }
+
+  body.i-basse .sec-row[data-inst="basse"] { display:block; }
+  body.i-guitare .sec-row[data-inst="guitare"] { display:block; }
+  body.i-harmonica .sec-row[data-inst="harmonica"] { display:block; }
+  body.i-clavier .sec-row[data-inst="clavier"] { display:block; }
+  body.i-synthe .sec-row[data-inst="synthe"] { display:block; }
+</style>
+</head>
+<body class="i-basse">
+<div class="page">
+  <header>
+    <h1>Quand la mémoire s&#x27;en mêle — Tablatures</h1>
+    <div class="meta">Basse · Guitare · Harmonica · Clavier · Synthé — 108 BPM — Mi mineur — Pop alternative électro · Rock sombre</div>
+  </header>
+  <p class="disclaimer">Tablatures établies à partir de l’enregistrement : à valider à l’oreille avant de jouer. La piste « Woodwinds » correspond à l’harmonica.</p>
+  <div class="controls">
+    <button class="instbtn active" onclick="setInst(this,'basse')">🎸 Basse</button>
+    <button class="instbtn" onclick="setInst(this,'guitare')">🎸 Guitare</button>
+    <button class="instbtn" onclick="setInst(this,'harmonica')">🎵 Harmonica</button>
+    <button class="instbtn" onclick="setInst(this,'clavier')">🎹 Clavier</button>
+    <button class="instbtn" onclick="setInst(this,'synthe')">🎛️ Synthé</button>
+  </div>
+  <div class="controls">
+    <button class="lvlbtn active" onclick="setLevel(this,'tips')">Avec conseils</button>
+    <button class="lvlbtn" onclick="setLevel(this,'pro')">Tablature seule (Pro)</button>
+  </div>
+
+
+  <section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Intro — dialogue <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <pre class="tab">A|-3--2-----|
+E|-------0--|</pre><p class="advice">Motif répété : Do, Si, Mi.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Intro — dialogue <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Grille : <b>C – B – Em</b></p><pre class="tab">G|-5--5--4--4--------|
+D|-5--5--4--4--2--2--|
+A|-3--3--2--2--2--2--|
+E|-------------0--0--|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Intro — dialogue <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Intro — dialogue <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Accords : <b>C – B – Em</b></p><p class="chord-center">Touches : C = Do Mi Sol · B = Si Ré# Fa# · Em = Mi Sol Si</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Intro — dialogue <span class="bar-ref">mesure 1 — 0:00</span></h4>
+      <p class="chord-center">Accords : <b>C – B – Em</b></p><p class="chord-center">Touches : C = Do Mi Sol · B = Si Ré# Fa# · Em = Mi Sol Si</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:22</span></h4>
+      <pre class="tab">D|----1--0-----------------|
+A|----------0--3--------2--|
+E|-0--------------0--2-----|</pre><p class="advice">Descente par demi-tons : Mi, Ré#, Ré, puis La, Do, Mi, Fa#, Si ; une note par mesure en croches.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:22</span></h4>
+      <p class="chord-center">Grille : <b>Em – Em/D# – Em/D – A – C – Em – F# – B</b></p><pre class="tab">G|-------------------2--2--5--5--------------4--4--|
+D|-2--2--2--2--2--2--2--2--5--5--2--2--4--4--4--4--|
+A|-2--2--2--2--2--2--0--0--3--3--2--2--4--4--2--2--|
+E|-0--0--0--0--0--0--------------0--0--2--2--------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:22</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:22</span></h4>
+      
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Couplet 1 <span class="bar-ref">mesure 11 — 0:22</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pré-refrain 1 <span class="bar-ref">mesure 27 — 0:57</span></h4>
+      <pre class="tab">A|-0-----2-----0--------2--|
+E|----0-----0-----0--2-----|</pre><p class="advice">Motif répété : La, Mi, Si, Mi, La, Mi, Fa#, Si.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pré-refrain 1 <span class="bar-ref">mesure 27 — 0:57</span></h4>
+      <p class="chord-center">Grille : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><pre class="tab">G|-2--2--------4--4--------2--2--------------4--4--|
+D|-2--2--2--2--4--4--2--2--2--2--2--2--4--4--4--4--|
+A|-0--0--2--2--2--2--2--2--0--0--2--2--4--4--2--2--|
+E|-------0--0--------0--0--------0--0--2--2--------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pré-refrain 1 <span class="bar-ref">mesure 27 — 0:57</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Pré-refrain 1 <span class="bar-ref">mesure 27 — 0:57</span></h4>
+      <p class="chord-center">Accords : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><p class="chord-center">Touches : Am = La Do Mi · Em = Mi Sol Si · B = Si Ré# Fa# · F# = Fa# La# Do#</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Pré-refrain 1 <span class="bar-ref">mesure 27 — 0:57</span></h4>
+      <p class="chord-center">Accords : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><p class="chord-center">Touches : Am = La Do Mi · Em = Mi Sol Si · B = Si Ré# Fa# · F# = Fa# La# Do#</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain 1 <span class="bar-ref">mesure 35 — 1:15</span></h4>
+      <pre class="tab">D|-------0-----|
+A|----------0--|
+E|-0--3--------|</pre><p class="advice">Motif répété : Mi, Sol, Ré, La.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain 1 <span class="bar-ref">mesure 35 — 1:15</span></h4>
+      <p class="chord-center">Grille : <b>Em – G – D – A</b></p><pre class="tab">G|-------------7--7--2--2--|
+D|-2--2--5--5--7--7--2--2--|
+A|-2--2--5--5--5--5--0--0--|
+E|-0--0--3--3--------------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain 1 <span class="bar-ref">mesure 35 — 1:15</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Refrain 1 <span class="bar-ref">mesure 35 — 1:15</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – A</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · A = La Do# Mi</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Refrain 1 <span class="bar-ref">mesure 35 — 1:15</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – A</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · A = La Do# Mi</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Break — harmonica <span class="bar-ref">mesure 44 — 1:35</span></h4>
+      <pre class="tab">E|-0--|</pre><p class="advice">Mi tenu en croches.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Break — harmonica <span class="bar-ref">mesure 44 — 1:35</span></h4>
+      
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Break — harmonica <span class="bar-ref">mesure 44 — 1:35</span></h4>
+      <p class="chord-center">Notes : <b>Sib, Si, Sib, La</b></p><p class="advice">Petite phrase bluesy avec bends, entre le refrain et le couplet 2.</p>
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Break — harmonica <span class="bar-ref">mesure 44 — 1:35</span></h4>
+      
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Break — harmonica <span class="bar-ref">mesure 44 — 1:35</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Couplet 2 <span class="bar-ref">mesure 48 — 1:44</span></h4>
+      <pre class="tab">D|----1--0-----------------|
+A|----------0--3--------2--|
+E|-0--------------0--2-----|</pre><p class="advice">Motif répété : Mi, Ré#, Ré, La, Do, Mi, Fa#, Si.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Couplet 2 <span class="bar-ref">mesure 48 — 1:44</span></h4>
+      <p class="chord-center">Grille : <b>Em – Em/D# – Em/D – A – C – Em – F# – B</b></p><pre class="tab">G|-------------------2--2--5--5--------------4--4--|
+D|-2--2--2--2--2--2--2--2--5--5--2--2--4--4--4--4--|
+A|-2--2--2--2--2--2--0--0--3--3--2--2--4--4--2--2--|
+E|-0--0--0--0--0--0--------------0--0--2--2--------|</pre><p class="advice">Entre au milieu du couplet ; power chords, un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Couplet 2 <span class="bar-ref">mesure 48 — 1:44</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Couplet 2 <span class="bar-ref">mesure 48 — 1:44</span></h4>
+      
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Couplet 2 <span class="bar-ref">mesure 48 — 1:44</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 64 — 2:20</span></h4>
+      
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 64 — 2:20</span></h4>
+      <p class="chord-center">Grille : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><pre class="tab">G|-2--2--------4--4--------2--2--------------4--4--|
+D|-2--2--2--2--4--4--2--2--2--2--2--2--4--4--4--4--|
+A|-0--0--2--2--2--2--2--2--0--0--2--2--4--4--2--2--|
+E|-------0--0--------0--0--------0--0--2--2--------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 64 — 2:20</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 64 — 2:20</span></h4>
+      <p class="chord-center">Accords : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><p class="chord-center">Touches : Am = La Do Mi · Em = Mi Sol Si · B = Si Ré# Fa# · F# = Fa# La# Do#</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Pré-refrain 2 <span class="bar-ref">mesure 64 — 2:20</span></h4>
+      <p class="chord-center">Accords : <b>Am – Em – B – Em – Am – Em – F# – B</b></p><p class="chord-center">Touches : Am = La Do Mi · Em = Mi Sol Si · B = Si Ré# Fa# · F# = Fa# La# Do#</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain 2 <span class="bar-ref">mesure 72 — 2:37</span></h4>
+      <pre class="tab">D|-------0-----|
+A|----------0--|
+E|-0--3--------|</pre><p class="advice">Motif répété : Mi, Sol, Ré, La.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain 2 <span class="bar-ref">mesure 72 — 2:37</span></h4>
+      <p class="chord-center">Grille : <b>Em – G – D – A</b></p><pre class="tab">G|-------------7--7--2--2--|
+D|-2--2--5--5--7--7--2--2--|
+A|-2--2--5--5--5--5--0--0--|
+E|-0--0--3--3--------------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain 2 <span class="bar-ref">mesure 72 — 2:37</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Refrain 2 <span class="bar-ref">mesure 72 — 2:37</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – A</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · A = La Do# Mi</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Refrain 2 <span class="bar-ref">mesure 72 — 2:37</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – A</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · A = La Do# Mi</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Pont <span class="bar-ref">mesure 81 — 2:57</span></h4>
+      <pre class="tab">A|----2--|
+E|-0-----|</pre><p class="advice">Mi en pédale, croches régulières, puis Si pour relancer le refrain.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Pont <span class="bar-ref">mesure 81 — 2:57</span></h4>
+      <p class="chord-center">Grille : <b>Em – B</b></p><pre class="tab">G|-------4--4--|
+D|-2--2--4--4--|
+A|-2--2--2--2--|
+E|-0--0--------|</pre><p class="advice">Em tenu longtemps, puis B ; laisser la tension monter.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Pont <span class="bar-ref">mesure 81 — 2:57</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Pont <span class="bar-ref">mesure 81 — 2:57</span></h4>
+      <p class="chord-center">Accords : <b>Em – B</b></p><p class="chord-center">Touches : Em = Mi Sol Si · B = Si Ré# Fa#</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Pont <span class="bar-ref">mesure 81 — 2:57</span></h4>
+      
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Refrain final <span class="bar-ref">mesure 90 — 3:17</span></h4>
+      <pre class="tab">D|-------0-----|
+A|----------0--|
+E|-0--3--------|</pre><p class="advice">Motif répété : Mi, Sol, Ré, La.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Refrain final <span class="bar-ref">mesure 90 — 3:17</span></h4>
+      <p class="chord-center">Grille : <b>Em – G – D – Am</b></p><pre class="tab">G|-------------7--7--2--2--|
+D|-2--2--5--5--7--7--2--2--|
+A|-2--2--5--5--5--5--0--0--|
+E|-0--0--3--3--------------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Refrain final <span class="bar-ref">mesure 90 — 3:17</span></h4>
+      
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Refrain final <span class="bar-ref">mesure 90 — 3:17</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – Am</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · Am = La Do Mi</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Refrain final <span class="bar-ref">mesure 90 — 3:17</span></h4>
+      <p class="chord-center">Accords : <b>Em – G – D – Am</b></p><p class="chord-center">Touches : Em = Mi Sol Si · G = Sol Si Ré · D = Ré Fa# La · Am = La Do Mi</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section><section class="sec"><div class="sec-row" data-inst="basse">
+      <h4>Outro — dialogue <span class="bar-ref">mesure 100 — 3:40</span></h4>
+      <pre class="tab">D|----------1--0-----------|
+A|-3--2-----------4--3--2--|
+E|-------0-----------------|</pre><p class="advice">Do, Si, puis descente par demi-tons de Mi à Si.</p>
+    </div><div class="sec-row" data-inst="guitare">
+      <h4>Outro — dialogue <span class="bar-ref">mesure 100 — 3:40</span></h4>
+      <p class="chord-center">Grille : <b>C – B – Em – Em/D# – Em/D – C#m – C – B</b></p><pre class="tab">G|-5--5--4--4--------------------6--6--5--5--4--4--|
+D|-5--5--4--4--2--2--2--2--2--2--6--6--5--5--4--4--|
+A|-3--3--2--2--2--2--2--2--2--2--4--4--3--3--2--2--|
+E|-------------0--0--0--0--0--0--------------------|</pre><p class="advice">Power chords, deux coups par accord, son clair et texturé ; un accord par mesure.</p>
+    </div><div class="sec-row" data-inst="harmonica">
+      <h4>Outro — dialogue <span class="bar-ref">mesure 100 — 3:40</span></h4>
+      <p class="chord-center">Notes : <b>Si, Sib, Mi</b></p><p class="advice">Dernière phrase, tout à la fin.</p>
+    </div><div class="sec-row" data-inst="clavier">
+      <h4>Outro — dialogue <span class="bar-ref">mesure 100 — 3:40</span></h4>
+      <p class="chord-center">Accords : <b>C – B – Em – Em/D# – Em/D – C#m – C – B</b></p><p class="chord-center">Touches : C = Do Mi Sol · B = Si Ré# Fa# · Em = Mi Sol Si · Em/D# = Mi Sol Si (basse Ré#) · Em/D = Mi Sol Si (basse Ré) · C#m = Do# Mi Sol#</p>
+    </div><div class="sec-row" data-inst="synthe">
+      <h4>Outro — dialogue <span class="bar-ref">mesure 100 — 3:40</span></h4>
+      <p class="chord-center">Accords : <b>C – B – Em – Em/D# – Em/D – C#m – C – B</b></p><p class="chord-center">Touches : C = Do Mi Sol · B = Si Ré# Fa# · Em = Mi Sol Si · Em/D# = Mi Sol Si (basse Ré#) · Em/D = Mi Sol Si (basse Ré) · C#m = Do# Mi Sol#</p><p class="advice">Nappe de fond : tenir les accords, sans attaque marquée.</p>
+    </div></section>
+
+  <div class="tips-block">
+    <h4>Conseils généraux</h4>
+    <p class="advice">Tonalité : Mi mineur, 108 BPM. Les couplets reposent sur une basse qui descend par demi-tons : Mi, Ré#, Ré, puis La, Do, Mi, Fa#, Si. Les pré-refrains alternent Am, Em et B ; les refrains tournent sur Em – G – D – A. Le pont tient un Mi en pédale avant de remonter vers Si. L’harmonica joue deux courtes phrases : après le premier refrain et à la fin. Guitare : power chords en positions simples ; déplacez la forme le long du manche si vous préférez un autre doigté.</p>
+  </div>
+
+  <footer>www.trefleminotaure.com · © 2026 Trèfle &amp; Minotaure</footer>
+</div>
+<script>
+const INSTS=["i-basse", "i-guitare", "i-harmonica", "i-clavier", "i-synthe"];
+function setInst(btn, inst){
+  document.body.classList.remove(...INSTS);
+  document.body.classList.add("i-"+inst);
+  document.querySelectorAll(".instbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+}
+function setLevel(btn, lvl){
+  document.body.classList.toggle("pro", lvl==="pro");
+  document.querySelectorAll(".lvlbtn").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+}
+</script>
+</body>
+</html>

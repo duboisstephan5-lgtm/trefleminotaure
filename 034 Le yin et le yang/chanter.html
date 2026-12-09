@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Le yin et le yang, l’ombre et la lumière — Paroles</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; background:#10121c; background-image: radial-gradient(circle at 50% 0%, #1c2038, #08090f 80%); font-family:'Cormorant Garamond', serif; }
+  .page { max-width:960px; margin:30px auto; background:#f5ecd7; border:3px solid #4a5a8f; border-radius:10px; padding:30px clamp(14px,4vw,44px) 50px; }
+  header { text-align:center; margin-bottom:20px; }
+  header h1 { font-family:'Cinzel', serif; color:#1c2038; font-size:1.6rem; margin-bottom:4px; }
+  .meta { color:#4a5a8f; font-size:.95rem; }
+  .controls { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; margin:18px 0 26px; }
+  .ctrl-group { display:flex; gap:6px; align-items:center; }
+  .ctrl-group label { font-size:.85rem; color:#3d4a70; margin-right:4px; }
+  button.langbtn, button.speedbtn { font-family:'Cinzel', serif; font-size:.8rem; padding:6px 14px; border-radius:6px; border:1px solid #8a9ac9; background:#fff; cursor:pointer; }
+  button.langbtn.active, button.speedbtn.active { background:#2e3f7a; color:#fff; }
+  .sec { margin-bottom:26px; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap; }
+  .section-label { font-family:'Cinzel', serif; font-weight:600; color:#1c2038; font-size:1rem; }
+  .voice-badge { font-size:.72rem; color:#fff; background:#b8962e; border-radius:10px; padding:2px 10px; }
+  .playbtn { margin-left:auto; border:none; background:#2e3f7a; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer; font-size:.85rem; }
+  .tagrow { font-size:.78rem; font-style:italic; color:#b8962e; opacity:.85; margin:4px 0; }
+  .lyric-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-bottom:6px; font-size:1.15rem; font-style:italic; }
+  .lyric-row.ghost { opacity:.75; }
+  .col { padding:4px 8px; border-radius:4px; }
+  .col.fr { background:#e8f0fc; }
+  .col.es { background:#f5ead5; }
+  .col.en { background:#fce8ec; }
+  body.show-fr .col.es, body.show-fr .col.en { display:none; }
+  body.show-fr .lyric-row { grid-template-columns:1fr; }
+  body.show-es .col.fr, body.show-es .col.en { display:none; }
+  body.show-es .lyric-row { grid-template-columns:1fr; }
+  body.show-en .col.fr, body.show-en .col.es { display:none; }
+  body.show-en .lyric-row { grid-template-columns:1fr; }
+  footer { text-align:center; margin-top:34px; color:#3d4a70; font-size:.85rem; border-top:1px solid #c3cbe0; padding-top:14px; }
+  .sec.instr { opacity:.5; font-style:italic; }
+  .instr-note { font-size:1rem; font-style:italic; color:#3d4a70; }
+</style>
+</head>
+<body class="show-fr">
+<div class="page">
+  <header>
+    <h1>Le yin et le yang, l’ombre et la lumière <span style="opacity:.5;">/ El yin y el yang, la sombra y la luz / Yin and Yang, the Shadow and the Light</span></h1>
+    <div class="meta">Rock alternatif cinématique · Blues rock · Trèfle &amp; Minotaure</div>
+    <div class="meta">🇫🇷 76 BPM · Mi mineur · 5:30 &nbsp;|&nbsp; 🇪🇸 72 BPM · Mi mineur · 5:52 &nbsp;|&nbsp; 🇬🇧 76 BPM · Mi mineur · 5:54</div>
+  </header>
+
+  <div class="controls">
+    <div class="ctrl-group">
+      <label>Langue :</label>
+      <button class="langbtn" onclick="setLang('all')">Trilingue</button>
+      <button class="langbtn active" onclick="setLang('fr')">🇫🇷 Français</button>
+      <button class="langbtn" onclick="setLang('es')">🇪🇸 Español</button>
+      <button class="langbtn" onclick="setLang('en')">🇬🇧 English</button>
+    </div>
+    <div class="ctrl-group">
+      <label>Vitesse :</label>
+      <button class="speedbtn" onclick="setSpeed(0.7)">× 0.7</button>
+      <button class="speedbtn active" onclick="setSpeed(0.9)">× 0.9</button>
+      <button class="speedbtn" onclick="setSpeed(1.0)">× 1.0</button>
+    </div>
+  </div>
+
+<section class="sec instr" id="sec-intro">
+    <div class="sec-head">
+      <span class="section-label">Intro / Intro / Intro</span>
+    </div>
+<div class="instr-note">Instrumental — piano en arpèges, synthés sombres, guitare et basse ; montée dramatique</div>
+  </section>
+<section class="sec" id="sec-verse1">
+    <div class="sec-head">
+      <span class="section-label">Couplet 1 / Estrofa 1 / Verse 1</span>
+      <span class="voice-badge">Minotaure</span>
+      <button class="playbtn" onclick="playSec('verse1')">▶</button>
+    </div>
+<div class="tagrow">[ROCK ALTERNATIF ATMOSPHÉRIQUE — basse, piano, synthés sombres]</div>
+<div class="lyric-row ">
+      <div class="col fr">Tant d&#x27;hivers à marcher sur le fil</div>
+      <div class="col es">Tantos inviernos caminando en la cuerda floja</div>
+      <div class="col en">So many winters walking a tightrope</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je n&#x27;ai jamais su trouver les mots faciles</div>
+      <div class="col es">Nunca supe encontrar las palabras sencillas</div>
+      <div class="col en">I never knew the easy words to say</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mon cœur est une forteresse fermée à clé</div>
+      <div class="col es">Mi corazón es un castillo bajo llave</div>
+      <div class="col en">My heart&#x27;s a fortress, bolted, locked away</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Un silence froid où tu as su entrer</div>
+      <div class="col es">Un frío silencio donde tú encontraste la clave</div>
+      <div class="col en">A frozen silence, still you found your way</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu as connu mes ombres et mes tempêtes</div>
+      <div class="col es">Conociste mis sombras y mis tormentas</div>
+      <div class="col en">You&#x27;ve known my shadows, every storm I bring</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Sans jamais détourner les yeux ni baisser la tête</div>
+      <div class="col es">Y nunca bajaste la mirada, siempre atenta</div>
+      <div class="col en">You never looked away, you never bowed to anything</div>
+    </div>
+  </section>
+<section class="sec" id="sec-pre">
+    <div class="sec-head">
+      <span class="section-label">Pré-refrain / Pre-estribillo / Pre-chorus</span>
+      <span class="voice-badge">Minotaure + harmonies</span>
+      <button class="playbtn" onclick="playSec('pre')">▶</button>
+    </div>
+<div class="tagrow">[MONTÉE PROGRESSIVE — batterie et synthés qui grimpent]</div>
+<div class="lyric-row ">
+      <div class="col fr">Je suis l&#x27;ombre, tu es la lumière</div>
+      <div class="col es">Yo soy la sombra, tú eres la luz</div>
+      <div class="col en">I am the shadow, you are the light</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Deux caractères, deux façons d&#x27;être</div>
+      <div class="col es">Dos formas de ser, dos maneras de sentir</div>
+      <div class="col en">Two different hearts, two ways to live this life</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et malgré tout ce qu&#x27;on a traversé</div>
+      <div class="col es">Y a pesar de todo lo que hemos pasado</div>
+      <div class="col en">And after all that we&#x27;ve been through, I know</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">C&#x27;est encore vers toi que je veux avancer</div>
+      <div class="col es">Es hacia ti que sigo caminando</div>
+      <div class="col en">It&#x27;s still towards you that I want to go</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus">
+    <div class="sec-head">
+      <span class="section-label">Refrain 1 / Estribillo 1 / Chorus 1</span>
+      <span class="voice-badge">Minotaure + harmonies</span>
+      <button class="playbtn" onclick="playSec('chorus')">▶</button>
+    </div>
+<div class="tagrow">[REFRAIN EXPLOSIF — riffs massifs, piano, synthés]</div>
+<div class="lyric-row ">
+      <div class="col fr">Oh, merci d&#x27;être là, mon ancre dans le noir</div>
+      <div class="col es">Oh, gracias por estar aquí, mi ancla en la noche oscura</div>
+      <div class="col en">Oh, thank you for being here, my anchor in the dark</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand tout s&#x27;effondre, tu restes mon espoir</div>
+      <div class="col es">Cuando todo se derrumba, sigues siendo mi esperanza</div>
+      <div class="col en">When it all comes crashing down, you&#x27;re the hope inside my heart</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es mon souffle, tu es ma vie</div>
+      <div class="col es">Eres mi aliento, eres mi vida</div>
+      <div class="col en">You are my breath, you are my life</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma grand-voile quand le vent faiblit</div>
+      <div class="col es">Mi vela mayor cuando el viento amaina</div>
+      <div class="col en">My mainsail when the winds grow weak</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma boussole quand je perds le nord</div>
+      <div class="col es">Eres mi brújula cuando pierdo el norte</div>
+      <div class="col en">You&#x27;re my compass when my north is gone</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Même si mon humour n&#x27;est pas toujours drôle</div>
+      <div class="col es">Aunque mis bromas no siempre hagan reír</div>
+      <div class="col en">Even if my jokes don&#x27;t always make you laugh</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je te désire encore, de tout mon être</div>
+      <div class="col es">Te sigo deseando con todo mi ser</div>
+      <div class="col en">I still desire you with all my being</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es et resteras mon étoile</div>
+      <div class="col es">Eres y serás por siempre mi estrella</div>
+      <div class="col en">You are, and you will always be, my star</div>
+    </div>
+  </section>
+<section class="sec instr" id="sec-trans">
+    <div class="sec-head">
+      <span class="section-label">Transition / Transición / Transition</span>
+    </div>
+<div class="instr-note">Arrêt net, silence, puis reprise rock ; l’harmonica apparaît en fond</div>
+  </section>
+<section class="sec" id="sec-verse2">
+    <div class="sec-head">
+      <span class="section-label">Couplet 2 / Estrofa 2 / Verse 2</span>
+      <span class="voice-badge">Minotaure</span>
+      <button class="playbtn" onclick="playSec('verse2')">▶</button>
+    </div>
+<div class="tagrow">[ROCK PUISSANT — harmonica discret entre les phrases]</div>
+<div class="lyric-row ">
+      <div class="col fr">Je vois ton corps qui lutte à chaque instant</div>
+      <div class="col es">Veo tu cuerpo que lucha constantemente</div>
+      <div class="col en">I see your body fighting every day</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Contre ces douleurs qui te volent le présent</div>
+      <div class="col es">Contra el dolor que te roba el presente</div>
+      <div class="col en">Against the pain that steals your present away</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Les blessures du passé gravées dans ta chair</div>
+      <div class="col es">Las heridas del pasado grabadas en tu piel</div>
+      <div class="col en">The wounds of yesterday carved into your skin</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais dans tes yeux brûle toujours la lumière</div>
+      <div class="col es">Pero en tus ojos la luz sigue ardiendo</div>
+      <div class="col en">But in your eyes the light still burns within</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu te bats en silence, debout malgré le poids</div>
+      <div class="col es">Luchas en silencio, de pie aunque te duela</div>
+      <div class="col en">You fight in silence, never falling to your knees</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et tout ce courage, tu le donnes pour nous deux, pour moi</div>
+      <div class="col es">Y todo ese valor lo entregas por los dos, por mí</div>
+      <div class="col en">And all that courage, you give for both of us, for me</div>
+    </div>
+  </section>
+<section class="sec" id="sec-chorus2">
+    <div class="sec-head">
+      <span class="section-label">Refrain 2 / Estribillo 2 / Chorus 2</span>
+      <span class="voice-badge">Minotaure + harmonies</span>
+      <button class="playbtn" onclick="playSec('chorus2')">▶</button>
+    </div>
+<div class="tagrow">[ROCK À PLEINE PUISSANCE — le blues reste discret]</div>
+<div class="lyric-row ">
+      <div class="col fr">Oh, merci d&#x27;être là, mon ancre dans le noir</div>
+      <div class="col es">Oh, gracias por estar aquí, mi ancla en la noche oscura</div>
+      <div class="col en">Oh, thank you for being here, my anchor in the dark</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand tout s&#x27;effondre, tu restes mon espoir</div>
+      <div class="col es">Cuando todo se derrumba, sigues siendo mi esperanza</div>
+      <div class="col en">When it all comes crashing down, you&#x27;re the hope inside my heart</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es mon souffle, tu es ma vie</div>
+      <div class="col es">Eres mi aliento, eres mi vida</div>
+      <div class="col en">You are my breath, you are my life</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma grand-voile quand le vent faiblit</div>
+      <div class="col es">Mi vela mayor cuando el viento amaina</div>
+      <div class="col en">My mainsail when the winds grow weak</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma boussole quand je perds le nord</div>
+      <div class="col es">Eres mi brújula cuando pierdo el norte</div>
+      <div class="col en">You&#x27;re my compass when my north is gone</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Même si mon humour n&#x27;est pas toujours drôle</div>
+      <div class="col es">Aunque mis bromas no siempre hagan reír</div>
+      <div class="col en">Even if my jokes don&#x27;t always make you laugh</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je te désire encore, de tout mon être</div>
+      <div class="col es">Te sigo deseando con todo mi ser</div>
+      <div class="col en">I still desire you with all my being</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es et resteras mon étoile</div>
+      <div class="col es">Eres y serás por siempre mi estrella</div>
+      <div class="col en">You are, and you will always be, my star</div>
+    </div>
+  </section>
+<section class="sec instr" id="sec-transfo">
+    <div class="sec-head">
+      <span class="section-label">Transformation instrumentale / Transformación instrumental / Instrumental transformation</span>
+    </div>
+<div class="instr-note">Le rock glisse vers le blues : piano et synthés s’effacent, l’harmonica prend la mélodie</div>
+  </section>
+<section class="sec instr" id="sec-solo">
+    <div class="sec-head">
+      <span class="section-label">Solo de guitare / Solo de guitarra / Guitar solo</span>
+    </div>
+<div class="instr-note">Solo en Mi mineur pentatonique blues ; dialogue harmonica et guitare slide</div>
+  </section>
+<section class="sec" id="sec-verse3">
+    <div class="sec-head">
+      <span class="section-label">Couplet 3 / Estrofa 3 / Verse 3</span>
+      <span class="voice-badge">Minotaure</span>
+      <button class="playbtn" onclick="playSec('verse3')">▶</button>
+    </div>
+<div class="tagrow">[INTIME — guitare acoustique et harmonica seuls]</div>
+<div class="lyric-row ">
+      <div class="col fr">Ma froideur n&#x27;a jamais été voulue</div>
+      <div class="col es">Nunca fui frío por elección</div>
+      <div class="col en">My coldness was never by choice</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ne crois jamais que mon cœur ne te voit pas</div>
+      <div class="col es">No pienses que mi corazón no te ve</div>
+      <div class="col en">Don&#x27;t ever think my heart can&#x27;t see you here</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">J&#x27;ai tant de sentiments que je ne sais montrer</div>
+      <div class="col es">Tengo tantos sentimientos que no sé mostrar</div>
+      <div class="col en">So many feelings I don&#x27;t know how to show</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tant d&#x27;amour en moi que je ne sais exprimer</div>
+      <div class="col es">Tanto amor por dentro que no sé expresar</div>
+      <div class="col en">So much love inside, but the words won&#x27;t flow</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Ce n&#x27;est pas que je ressens moins que les autres</div>
+      <div class="col es">No es que yo sienta menos que los demás</div>
+      <div class="col en">It&#x27;s not that I feel less than all the rest</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">C&#x27;est que je ne sais pas toujours comment te le dire</div>
+      <div class="col es">Es que no siempre sé cómo decírtelo, nada más</div>
+      <div class="col en">It&#x27;s that I can&#x27;t always find the words to say it best</div>
+    </div>
+  </section>
+<section class="sec" id="sec-bridge">
+    <div class="sec-head">
+      <span class="section-label">Pont / Puente / Bridge</span>
+      <span class="voice-badge">Minotaure + harmonies</span>
+      <button class="playbtn" onclick="playSec('bridge')">▶</button>
+    </div>
+<div class="tagrow">[MONTÉE BLUES ROCK — l’harmonica mène, la slide rejoint]</div>
+<div class="lyric-row ">
+      <div class="col fr">Je ne sais pas toujours aimer comme il faut</div>
+      <div class="col es">No siempre sé amar como se debe</div>
+      <div class="col en">I don&#x27;t always love the way I should</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Mais mon âme te crie ce qu&#x27;étouffent mes mots</div>
+      <div class="col es">Pero mi alma te grita lo que mi voz no se atreve</div>
+      <div class="col en">But my soul cries out what my words never could</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je te désire encore, je te choisis encore</div>
+      <div class="col es">Te sigo deseando, te elijo otra vez</div>
+      <div class="col en">I want you still, I choose you still</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et sans toi, la vie perdrait toute sa saveur</div>
+      <div class="col es">Sin ti la vida perdería su sabor, lo sé</div>
+      <div class="col en">Without you, life would lose its taste, its thrill</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Depuis la nuit des temps, si je devais choisir</div>
+      <div class="col es">Desde la noche de los tiempos, si tuviera que elegir</div>
+      <div class="col en">Since the dawn of time, if I had to choose again</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">C&#x27;est encore avec toi que je veux vivre</div>
+      <div class="col es">Contigo es con quien siempre quiero vivir</div>
+      <div class="col en">It&#x27;s with you I still want to share my life</div>
+    </div>
+  </section>
+<section class="sec" id="sec-final">
+    <div class="sec-head">
+      <span class="section-label">Refrain final / Estribillo final / Final chorus</span>
+      <span class="voice-badge">Minotaure + harmonies</span>
+      <button class="playbtn" onclick="playSec('final')">▶</button>
+    </div>
+<div class="tagrow">[BLUES ROCK ÉPIQUE — sans piano ni synthés]</div>
+<div class="lyric-row ">
+      <div class="col fr">Oh, merci d&#x27;être là, mon ancre dans le noir</div>
+      <div class="col es">Oh, gracias por estar aquí, mi ancla en la noche oscura</div>
+      <div class="col en">Oh, thank you for being here, my anchor in the dark</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Quand tout s&#x27;effondre, tu restes mon espoir</div>
+      <div class="col es">Cuando todo se derrumba, sigues siendo mi esperanza</div>
+      <div class="col en">When it all comes crashing down, you&#x27;re the hope inside my heart</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es mon souffle, tu es ma vie</div>
+      <div class="col es">Eres mi aliento, eres mi vida</div>
+      <div class="col en">You are my breath, you are my life</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma grand-voile quand le vent faiblit</div>
+      <div class="col es">Mi vela mayor cuando el viento amaina</div>
+      <div class="col en">My mainsail when the winds grow weak</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es ma boussole quand je perds le nord</div>
+      <div class="col es">Eres mi brújula cuando pierdo el norte</div>
+      <div class="col en">You&#x27;re my compass when my north is gone</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Même si mon humour n&#x27;est pas toujours drôle</div>
+      <div class="col es">Aunque mis bromas no siempre hagan reír</div>
+      <div class="col en">Even if my jokes don&#x27;t always make you laugh</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je te désire encore, de tout mon être</div>
+      <div class="col es">Te sigo deseando con todo mi ser</div>
+      <div class="col en">I still desire you with all my being</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es et resteras mon étoile</div>
+      <div class="col es">Eres y serás por siempre mi estrella</div>
+      <div class="col en">You are, and you will always be, my star</div>
+    </div>
+  </section>
+<section class="sec instr" id="sec-duel">
+    <div class="sec-head">
+      <span class="section-label">Duel final / Duelo final / Final duel</span>
+    </div>
+<div class="instr-note">Duel guitare et harmonica, puis arrêt net et silence complet</div>
+  </section>
+<section class="sec" id="sec-outro">
+    <div class="sec-head">
+      <span class="section-label">Outro / Outro / Outro</span>
+      <span class="voice-badge">Minotaure — voix et harmonies</span>
+      <button class="playbtn" onclick="playSec('outro')">▶</button>
+    </div>
+<div class="tagrow">[MINOTAURE SEUL — harmonies discrètes, puis un dernier accord de guitare acoustique]</div>
+<div class="lyric-row ">
+      <div class="col fr">Je suis l’ombre...</div>
+      <div class="col es">Yo soy la sombra..</div>
+      <div class="col en">I am the shadow..</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Tu es la lumière...</div>
+      <div class="col es">Tú eres la luz..</div>
+      <div class="col en">You are the light..</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Et dans ce monde...</div>
+      <div class="col es">Y en este mundo..</div>
+      <div class="col en">And in this world..</div>
+    </div>
+<div class="lyric-row ">
+      <div class="col fr">Je veux vivre avec toi.</div>
+      <div class="col es">Quiero vivir contigo.</div>
+      <div class="col en">I want to live with you.</div>
+    </div>
+  </section>
+  <footer>www.trefleminotaure.com · © 2026 Trèfle &amp; Minotaure</footer>
+</div>
+
+<script>
+const SECS = {
+  "verse1": {
+    "fr": "Tant d'hivers à marcher sur le fil Je n'ai jamais su trouver les mots faciles Mon cœur est une forteresse fermée à clé Un silence froid où tu as su entrer Tu as connu mes ombres et mes tempêtes Sans jamais détourner les yeux ni baisser la tête",
+    "es": "Tantos inviernos caminando en la cuerda floja Nunca supe encontrar las palabras sencillas Mi corazón es un castillo bajo llave Un frío silencio donde tú encontraste la clave Conociste mis sombras y mis tormentas Y nunca bajaste la mirada, siempre atenta",
+    "en": "So many winters walking a tightrope I never knew the easy words to say My heart's a fortress, bolted, locked away A frozen silence, still you found your way You've known my shadows, every storm I bring You never looked away, you never bowed to anything"
+  },
+  "pre": {
+    "fr": "Je suis l'ombre, tu es la lumière Deux caractères, deux façons d'être Et malgré tout ce qu'on a traversé C'est encore vers toi que je veux avancer",
+    "es": "Yo soy la sombra, tú eres la luz Dos formas de ser, dos maneras de sentir Y a pesar de todo lo que hemos pasado Es hacia ti que sigo caminando",
+    "en": "I am the shadow, you are the light Two different hearts, two ways to live this life And after all that we've been through, I know It's still towards you that I want to go"
+  },
+  "chorus": {
+    "fr": "Oh, merci d'être là, mon ancre dans le noir Quand tout s'effondre, tu restes mon espoir Tu es mon souffle, tu es ma vie Tu es ma grand-voile quand le vent faiblit Tu es ma boussole quand je perds le nord Même si mon humour n'est pas toujours drôle Je te désire encore, de tout mon être Tu es et resteras mon étoile",
+    "es": "Oh, gracias por estar aquí, mi ancla en la noche oscura Cuando todo se derrumba, sigues siendo mi esperanza Eres mi aliento, eres mi vida Mi vela mayor cuando el viento amaina Eres mi brújula cuando pierdo el norte Aunque mis bromas no siempre hagan reír Te sigo deseando con todo mi ser Eres y serás por siempre mi estrella",
+    "en": "Oh, thank you for being here, my anchor in the dark When it all comes crashing down, you're the hope inside my heart You are my breath, you are my life My mainsail when the winds grow weak You're my compass when my north is gone Even if my jokes don't always make you laugh I still desire you with all my being You are, and you will always be, my star"
+  },
+  "verse2": {
+    "fr": "Je vois ton corps qui lutte à chaque instant Contre ces douleurs qui te volent le présent Les blessures du passé gravées dans ta chair Mais dans tes yeux brûle toujours la lumière Tu te bats en silence, debout malgré le poids Et tout ce courage, tu le donnes pour nous deux, pour moi",
+    "es": "Veo tu cuerpo que lucha constantemente Contra el dolor que te roba el presente Las heridas del pasado grabadas en tu piel Pero en tus ojos la luz sigue ardiendo Luchas en silencio, de pie aunque te duela Y todo ese valor lo entregas por los dos, por mí",
+    "en": "I see your body fighting every day Against the pain that steals your present away The wounds of yesterday carved into your skin But in your eyes the light still burns within You fight in silence, never falling to your knees And all that courage, you give for both of us, for me"
+  },
+  "chorus2": {
+    "fr": "Oh, merci d'être là, mon ancre dans le noir Quand tout s'effondre, tu restes mon espoir Tu es mon souffle, tu es ma vie Tu es ma grand-voile quand le vent faiblit Tu es ma boussole quand je perds le nord Même si mon humour n'est pas toujours drôle Je te désire encore, de tout mon être Tu es et resteras mon étoile",
+    "es": "Oh, gracias por estar aquí, mi ancla en la noche oscura Cuando todo se derrumba, sigues siendo mi esperanza Eres mi aliento, eres mi vida Mi vela mayor cuando el viento amaina Eres mi brújula cuando pierdo el norte Aunque mis bromas no siempre hagan reír Te sigo deseando con todo mi ser Eres y serás por siempre mi estrella",
+    "en": "Oh, thank you for being here, my anchor in the dark When it all comes crashing down, you're the hope inside my heart You are my breath, you are my life My mainsail when the winds grow weak You're my compass when my north is gone Even if my jokes don't always make you laugh I still desire you with all my being You are, and you will always be, my star"
+  },
+  "verse3": {
+    "fr": "Ma froideur n'a jamais été voulue Ne crois jamais que mon cœur ne te voit pas J'ai tant de sentiments que je ne sais montrer Tant d'amour en moi que je ne sais exprimer Ce n'est pas que je ressens moins que les autres C'est que je ne sais pas toujours comment te le dire",
+    "es": "Nunca fui frío por elección No pienses que mi corazón no te ve Tengo tantos sentimientos que no sé mostrar Tanto amor por dentro que no sé expresar No es que yo sienta menos que los demás Es que no siempre sé cómo decírtelo, nada más",
+    "en": "My coldness was never by choice Don't ever think my heart can't see you here So many feelings I don't know how to show So much love inside, but the words won't flow It's not that I feel less than all the rest It's that I can't always find the words to say it best"
+  },
+  "bridge": {
+    "fr": "Je ne sais pas toujours aimer comme il faut Mais mon âme te crie ce qu'étouffent mes mots Je te désire encore, je te choisis encore Et sans toi, la vie perdrait toute sa saveur Depuis la nuit des temps, si je devais choisir C'est encore avec toi que je veux vivre",
+    "es": "No siempre sé amar como se debe Pero mi alma te grita lo que mi voz no se atreve Te sigo deseando, te elijo otra vez Sin ti la vida perdería su sabor, lo sé Desde la noche de los tiempos, si tuviera que elegir Contigo es con quien siempre quiero vivir",
+    "en": "I don't always love the way I should But my soul cries out what my words never could I want you still, I choose you still Without you, life would lose its taste, its thrill Since the dawn of time, if I had to choose again It's with you I still want to share my life"
+  },
+  "final": {
+    "fr": "Oh, merci d'être là, mon ancre dans le noir Quand tout s'effondre, tu restes mon espoir Tu es mon souffle, tu es ma vie Tu es ma grand-voile quand le vent faiblit Tu es ma boussole quand je perds le nord Même si mon humour n'est pas toujours drôle Je te désire encore, de tout mon être Tu es et resteras mon étoile",
+    "es": "Oh, gracias por estar aquí, mi ancla en la noche oscura Cuando todo se derrumba, sigues siendo mi esperanza Eres mi aliento, eres mi vida Mi vela mayor cuando el viento amaina Eres mi brújula cuando pierdo el norte Aunque mis bromas no siempre hagan reír Te sigo deseando con todo mi ser Eres y serás por siempre mi estrella",
+    "en": "Oh, thank you for being here, my anchor in the dark When it all comes crashing down, you're the hope inside my heart You are my breath, you are my life My mainsail when the winds grow weak You're my compass when my north is gone Even if my jokes don't always make you laugh I still desire you with all my being You are, and you will always be, my star"
+  },
+  "outro": {
+    "fr": "Je suis l’ombre... Tu es la lumière... Et dans ce monde... Je veux vivre avec toi.",
+    "es": "Yo soy la sombra.. Tú eres la luz.. Y en este mundo.. Quiero vivir contigo.",
+    "en": "I am the shadow.. You are the light.. And in this world.. I want to live with you."
+  }
+}
+;
+const LANG_MAP = { fr:"fr-FR", es:"es-ES", en:"en-GB" };
+let curLang = "fr";
+let curSpeed = 0.9;
+function setLang(l){
+  document.body.classList.remove("show-fr","show-es","show-en");
+  document.querySelectorAll(".langbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+  if (l==="all") { curLang="fr"; } else { document.body.classList.add("show-"+l); curLang=l; }
+}
+function setSpeed(v){
+  curSpeed = v;
+  document.querySelectorAll(".speedbtn").forEach(b=>b.classList.remove("active"));
+  event.target.classList.add("active");
+}
+function playSec(id){
+  const txt = SECS[id][curLang];
+  if (!txt || !("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(txt);
+  u.lang = LANG_MAP[curLang];
+  u.rate = curSpeed;
+  window.speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>
